@@ -1,0 +1,1732 @@
+{
+  "total_samples": 10,
+  "total_turns": 5882,
+  "turns_per_sample": {
+    "count": 10,
+    "min": 369,
+    "max": 689,
+    "mean": 588.2,
+    "median": 646.0,
+    "stdev": 111.96052875902292
+  },
+  "total_qas": 1986,
+  "qas_per_sample": {
+    "count": 10,
+    "min": 105,
+    "max": 260,
+    "mean": 198.6,
+    "median": 197.5,
+    "stdev": 42.23316232535755
+  },
+  "qa_category_counts": {
+    "single": 1986
+  },
+  "sessions_per_sample": {
+    "count": 10,
+    "min": 19,
+    "max": 32,
+    "mean": 27.2,
+    "median": 29.0,
+    "stdev": 4.467661580737736
+  },
+  "words_per_turn": {
+    "count": 5882,
+    "min": 1,
+    "max": 87,
+    "mean": 22.742604556273378,
+    "median": 20.0,
+    "stdev": 12.613593370842313
+  },
+  "chars_per_turn": {
+    "count": 5882,
+    "min": 2,
+    "max": 454,
+    "mean": 123.5168310098606,
+    "median": 109.0,
+    "stdev": 68.5333291965796
+  },
+  "detailed_sessions": [
+    {
+      "sample_id": "conv-26",
+      "sessions": [
+        {
+          "session_id": "session_1",
+          "turn_count": 18,
+          "words": 281,
+          "chars": 1560
+        },
+        {
+          "session_id": "session_10",
+          "turn_count": 24,
+          "words": 626,
+          "chars": 3438
+        },
+        {
+          "session_id": "session_11",
+          "turn_count": 17,
+          "words": 478,
+          "chars": 2697
+        },
+        {
+          "session_id": "session_12",
+          "turn_count": 21,
+          "words": 485,
+          "chars": 2713
+        },
+        {
+          "session_id": "session_13",
+          "turn_count": 18,
+          "words": 448,
+          "chars": 2486
+        },
+        {
+          "session_id": "session_14",
+          "turn_count": 35,
+          "words": 843,
+          "chars": 4634
+        },
+        {
+          "session_id": "session_15",
+          "turn_count": 28,
+          "words": 656,
+          "chars": 3612
+        },
+        {
+          "session_id": "session_16",
+          "turn_count": 20,
+          "words": 655,
+          "chars": 3588
+        },
+        {
+          "session_id": "session_17",
+          "turn_count": 26,
+          "words": 698,
+          "chars": 3798
+        },
+        {
+          "session_id": "session_18",
+          "turn_count": 24,
+          "words": 487,
+          "chars": 2700
+        },
+        {
+          "session_id": "session_19",
+          "turn_count": 15,
+          "words": 422,
+          "chars": 2359
+        },
+        {
+          "session_id": "session_2",
+          "turn_count": 17,
+          "words": 450,
+          "chars": 2487
+        },
+        {
+          "session_id": "session_3",
+          "turn_count": 23,
+          "words": 772,
+          "chars": 4322
+        },
+        {
+          "session_id": "session_4",
+          "turn_count": 18,
+          "words": 526,
+          "chars": 2965
+        },
+        {
+          "session_id": "session_5",
+          "turn_count": 16,
+          "words": 381,
+          "chars": 2054
+        },
+        {
+          "session_id": "session_6",
+          "turn_count": 16,
+          "words": 386,
+          "chars": 2198
+        },
+        {
+          "session_id": "session_7",
+          "turn_count": 27,
+          "words": 666,
+          "chars": 3606
+        },
+        {
+          "session_id": "session_8",
+          "turn_count": 39,
+          "words": 805,
+          "chars": 4435
+        },
+        {
+          "session_id": "session_9",
+          "turn_count": 17,
+          "words": 363,
+          "chars": 2033
+        }
+      ]
+    },
+    {
+      "sample_id": "conv-30",
+      "sessions": [
+        {
+          "session_id": "session_1",
+          "turn_count": 28,
+          "words": 504,
+          "chars": 2716
+        },
+        {
+          "session_id": "session_10",
+          "turn_count": 14,
+          "words": 417,
+          "chars": 2279
+        },
+        {
+          "session_id": "session_11",
+          "turn_count": 22,
+          "words": 455,
+          "chars": 2383
+        },
+        {
+          "session_id": "session_12",
+          "turn_count": 19,
+          "words": 341,
+          "chars": 1921
+        },
+        {
+          "session_id": "session_13",
+          "turn_count": 23,
+          "words": 384,
+          "chars": 2154
+        },
+        {
+          "session_id": "session_14",
+          "turn_count": 20,
+          "words": 406,
+          "chars": 2253
+        },
+        {
+          "session_id": "session_15",
+          "turn_count": 22,
+          "words": 347,
+          "chars": 1853
+        },
+        {
+          "session_id": "session_16",
+          "turn_count": 16,
+          "words": 302,
+          "chars": 1608
+        },
+        {
+          "session_id": "session_17",
+          "turn_count": 21,
+          "words": 414,
+          "chars": 2242
+        },
+        {
+          "session_id": "session_18",
+          "turn_count": 22,
+          "words": 604,
+          "chars": 3362
+        },
+        {
+          "session_id": "session_19",
+          "turn_count": 14,
+          "words": 232,
+          "chars": 1271
+        },
+        {
+          "session_id": "session_2",
+          "turn_count": 16,
+          "words": 437,
+          "chars": 2369
+        },
+        {
+          "session_id": "session_3",
+          "turn_count": 14,
+          "words": 386,
+          "chars": 2072
+        },
+        {
+          "session_id": "session_4",
+          "turn_count": 19,
+          "words": 367,
+          "chars": 1962
+        },
+        {
+          "session_id": "session_5",
+          "turn_count": 23,
+          "words": 708,
+          "chars": 3864
+        },
+        {
+          "session_id": "session_6",
+          "turn_count": 19,
+          "words": 379,
+          "chars": 2052
+        },
+        {
+          "session_id": "session_7",
+          "turn_count": 17,
+          "words": 343,
+          "chars": 1906
+        },
+        {
+          "session_id": "session_8",
+          "turn_count": 26,
+          "words": 602,
+          "chars": 3287
+        },
+        {
+          "session_id": "session_9",
+          "turn_count": 14,
+          "words": 391,
+          "chars": 2031
+        }
+      ]
+    },
+    {
+      "sample_id": "conv-41",
+      "sessions": [
+        {
+          "session_id": "session_1",
+          "turn_count": 16,
+          "words": 303,
+          "chars": 1769
+        },
+        {
+          "session_id": "session_10",
+          "turn_count": 18,
+          "words": 608,
+          "chars": 3328
+        },
+        {
+          "session_id": "session_11",
+          "turn_count": 21,
+          "words": 559,
+          "chars": 3123
+        },
+        {
+          "session_id": "session_12",
+          "turn_count": 23,
+          "words": 576,
+          "chars": 3397
+        },
+        {
+          "session_id": "session_13",
+          "turn_count": 37,
+          "words": 868,
+          "chars": 4830
+        },
+        {
+          "session_id": "session_14",
+          "turn_count": 23,
+          "words": 631,
+          "chars": 3533
+        },
+        {
+          "session_id": "session_15",
+          "turn_count": 19,
+          "words": 444,
+          "chars": 2467
+        },
+        {
+          "session_id": "session_16",
+          "turn_count": 19,
+          "words": 382,
+          "chars": 2084
+        },
+        {
+          "session_id": "session_17",
+          "turn_count": 16,
+          "words": 421,
+          "chars": 2181
+        },
+        {
+          "session_id": "session_18",
+          "turn_count": 23,
+          "words": 546,
+          "chars": 2960
+        },
+        {
+          "session_id": "session_19",
+          "turn_count": 26,
+          "words": 770,
+          "chars": 4215
+        },
+        {
+          "session_id": "session_2",
+          "turn_count": 28,
+          "words": 672,
+          "chars": 3784
+        },
+        {
+          "session_id": "session_20",
+          "turn_count": 18,
+          "words": 472,
+          "chars": 2579
+        },
+        {
+          "session_id": "session_21",
+          "turn_count": 29,
+          "words": 561,
+          "chars": 3059
+        },
+        {
+          "session_id": "session_22",
+          "turn_count": 21,
+          "words": 564,
+          "chars": 3117
+        },
+        {
+          "session_id": "session_23",
+          "turn_count": 14,
+          "words": 347,
+          "chars": 1946
+        },
+        {
+          "session_id": "session_24",
+          "turn_count": 17,
+          "words": 399,
+          "chars": 2306
+        },
+        {
+          "session_id": "session_25",
+          "turn_count": 20,
+          "words": 439,
+          "chars": 2372
+        },
+        {
+          "session_id": "session_26",
+          "turn_count": 17,
+          "words": 456,
+          "chars": 2466
+        },
+        {
+          "session_id": "session_27",
+          "turn_count": 16,
+          "words": 367,
+          "chars": 2046
+        },
+        {
+          "session_id": "session_28",
+          "turn_count": 19,
+          "words": 407,
+          "chars": 2242
+        },
+        {
+          "session_id": "session_29",
+          "turn_count": 18,
+          "words": 480,
+          "chars": 2686
+        },
+        {
+          "session_id": "session_3",
+          "turn_count": 17,
+          "words": 444,
+          "chars": 2544
+        },
+        {
+          "session_id": "session_30",
+          "turn_count": 23,
+          "words": 569,
+          "chars": 3108
+        },
+        {
+          "session_id": "session_31",
+          "turn_count": 23,
+          "words": 476,
+          "chars": 2558
+        },
+        {
+          "session_id": "session_32",
+          "turn_count": 17,
+          "words": 403,
+          "chars": 2236
+        },
+        {
+          "session_id": "session_4",
+          "turn_count": 26,
+          "words": 492,
+          "chars": 2794
+        },
+        {
+          "session_id": "session_5",
+          "turn_count": 16,
+          "words": 510,
+          "chars": 2779
+        },
+        {
+          "session_id": "session_6",
+          "turn_count": 22,
+          "words": 549,
+          "chars": 3062
+        },
+        {
+          "session_id": "session_7",
+          "turn_count": 17,
+          "words": 417,
+          "chars": 2364
+        },
+        {
+          "session_id": "session_8",
+          "turn_count": 26,
+          "words": 626,
+          "chars": 3394
+        },
+        {
+          "session_id": "session_9",
+          "turn_count": 18,
+          "words": 407,
+          "chars": 2382
+        }
+      ]
+    },
+    {
+      "sample_id": "conv-42",
+      "sessions": [
+        {
+          "session_id": "session_1",
+          "turn_count": 22,
+          "words": 323,
+          "chars": 1723
+        },
+        {
+          "session_id": "session_10",
+          "turn_count": 16,
+          "words": 357,
+          "chars": 1982
+        },
+        {
+          "session_id": "session_11",
+          "turn_count": 20,
+          "words": 368,
+          "chars": 1927
+        },
+        {
+          "session_id": "session_12",
+          "turn_count": 19,
+          "words": 427,
+          "chars": 2307
+        },
+        {
+          "session_id": "session_13",
+          "turn_count": 23,
+          "words": 450,
+          "chars": 2408
+        },
+        {
+          "session_id": "session_14",
+          "turn_count": 27,
+          "words": 451,
+          "chars": 2501
+        },
+        {
+          "session_id": "session_15",
+          "turn_count": 17,
+          "words": 385,
+          "chars": 2072
+        },
+        {
+          "session_id": "session_16",
+          "turn_count": 16,
+          "words": 268,
+          "chars": 1383
+        },
+        {
+          "session_id": "session_17",
+          "turn_count": 21,
+          "words": 472,
+          "chars": 2586
+        },
+        {
+          "session_id": "session_18",
+          "turn_count": 16,
+          "words": 411,
+          "chars": 2210
+        },
+        {
+          "session_id": "session_19",
+          "turn_count": 22,
+          "words": 479,
+          "chars": 2660
+        },
+        {
+          "session_id": "session_2",
+          "turn_count": 29,
+          "words": 555,
+          "chars": 3010
+        },
+        {
+          "session_id": "session_20",
+          "turn_count": 19,
+          "words": 404,
+          "chars": 2261
+        },
+        {
+          "session_id": "session_21",
+          "turn_count": 20,
+          "words": 519,
+          "chars": 2861
+        },
+        {
+          "session_id": "session_22",
+          "turn_count": 23,
+          "words": 528,
+          "chars": 2771
+        },
+        {
+          "session_id": "session_23",
+          "turn_count": 30,
+          "words": 744,
+          "chars": 3947
+        },
+        {
+          "session_id": "session_24",
+          "turn_count": 19,
+          "words": 366,
+          "chars": 1959
+        },
+        {
+          "session_id": "session_25",
+          "turn_count": 29,
+          "words": 563,
+          "chars": 2997
+        },
+        {
+          "session_id": "session_26",
+          "turn_count": 24,
+          "words": 508,
+          "chars": 2815
+        },
+        {
+          "session_id": "session_27",
+          "turn_count": 38,
+          "words": 884,
+          "chars": 4761
+        },
+        {
+          "session_id": "session_28",
+          "turn_count": 33,
+          "words": 753,
+          "chars": 4014
+        },
+        {
+          "session_id": "session_29",
+          "turn_count": 15,
+          "words": 341,
+          "chars": 1842
+        },
+        {
+          "session_id": "session_3",
+          "turn_count": 25,
+          "words": 448,
+          "chars": 2408
+        },
+        {
+          "session_id": "session_4",
+          "turn_count": 19,
+          "words": 350,
+          "chars": 1903
+        },
+        {
+          "session_id": "session_5",
+          "turn_count": 21,
+          "words": 504,
+          "chars": 2747
+        },
+        {
+          "session_id": "session_6",
+          "turn_count": 13,
+          "words": 289,
+          "chars": 1605
+        },
+        {
+          "session_id": "session_7",
+          "turn_count": 13,
+          "words": 202,
+          "chars": 1059
+        },
+        {
+          "session_id": "session_8",
+          "turn_count": 22,
+          "words": 476,
+          "chars": 2444
+        },
+        {
+          "session_id": "session_9",
+          "turn_count": 18,
+          "words": 485,
+          "chars": 2678
+        }
+      ]
+    },
+    {
+      "sample_id": "conv-43",
+      "sessions": [
+        {
+          "session_id": "session_1",
+          "turn_count": 20,
+          "words": 368,
+          "chars": 2000
+        },
+        {
+          "session_id": "session_10",
+          "turn_count": 17,
+          "words": 344,
+          "chars": 1804
+        },
+        {
+          "session_id": "session_11",
+          "turn_count": 30,
+          "words": 703,
+          "chars": 3889
+        },
+        {
+          "session_id": "session_12",
+          "turn_count": 29,
+          "words": 644,
+          "chars": 3454
+        },
+        {
+          "session_id": "session_13",
+          "turn_count": 22,
+          "words": 426,
+          "chars": 2301
+        },
+        {
+          "session_id": "session_14",
+          "turn_count": 23,
+          "words": 512,
+          "chars": 2743
+        },
+        {
+          "session_id": "session_15",
+          "turn_count": 38,
+          "words": 953,
+          "chars": 5200
+        },
+        {
+          "session_id": "session_16",
+          "turn_count": 17,
+          "words": 557,
+          "chars": 3068
+        },
+        {
+          "session_id": "session_17",
+          "turn_count": 19,
+          "words": 432,
+          "chars": 2411
+        },
+        {
+          "session_id": "session_18",
+          "turn_count": 15,
+          "words": 265,
+          "chars": 1465
+        },
+        {
+          "session_id": "session_19",
+          "turn_count": 23,
+          "words": 815,
+          "chars": 4486
+        },
+        {
+          "session_id": "session_2",
+          "turn_count": 19,
+          "words": 488,
+          "chars": 2657
+        },
+        {
+          "session_id": "session_20",
+          "turn_count": 43,
+          "words": 804,
+          "chars": 4325
+        },
+        {
+          "session_id": "session_21",
+          "turn_count": 19,
+          "words": 524,
+          "chars": 3005
+        },
+        {
+          "session_id": "session_22",
+          "turn_count": 18,
+          "words": 484,
+          "chars": 2568
+        },
+        {
+          "session_id": "session_23",
+          "turn_count": 16,
+          "words": 399,
+          "chars": 2183
+        },
+        {
+          "session_id": "session_24",
+          "turn_count": 20,
+          "words": 387,
+          "chars": 2037
+        },
+        {
+          "session_id": "session_25",
+          "turn_count": 17,
+          "words": 387,
+          "chars": 2076
+        },
+        {
+          "session_id": "session_26",
+          "turn_count": 38,
+          "words": 790,
+          "chars": 4365
+        },
+        {
+          "session_id": "session_27",
+          "turn_count": 40,
+          "words": 858,
+          "chars": 4792
+        },
+        {
+          "session_id": "session_28",
+          "turn_count": 21,
+          "words": 289,
+          "chars": 1555
+        },
+        {
+          "session_id": "session_29",
+          "turn_count": 15,
+          "words": 353,
+          "chars": 1992
+        },
+        {
+          "session_id": "session_3",
+          "turn_count": 35,
+          "words": 696,
+          "chars": 3909
+        },
+        {
+          "session_id": "session_4",
+          "turn_count": 15,
+          "words": 267,
+          "chars": 1520
+        },
+        {
+          "session_id": "session_5",
+          "turn_count": 20,
+          "words": 464,
+          "chars": 2463
+        },
+        {
+          "session_id": "session_6",
+          "turn_count": 23,
+          "words": 718,
+          "chars": 3941
+        },
+        {
+          "session_id": "session_7",
+          "turn_count": 16,
+          "words": 533,
+          "chars": 2868
+        },
+        {
+          "session_id": "session_8",
+          "turn_count": 37,
+          "words": 957,
+          "chars": 5259
+        },
+        {
+          "session_id": "session_9",
+          "turn_count": 15,
+          "words": 371,
+          "chars": 1960
+        }
+      ]
+    },
+    {
+      "sample_id": "conv-44",
+      "sessions": [
+        {
+          "session_id": "session_1",
+          "turn_count": 24,
+          "words": 368,
+          "chars": 1940
+        },
+        {
+          "session_id": "session_10",
+          "turn_count": 29,
+          "words": 795,
+          "chars": 4282
+        },
+        {
+          "session_id": "session_11",
+          "turn_count": 38,
+          "words": 727,
+          "chars": 3739
+        },
+        {
+          "session_id": "session_12",
+          "turn_count": 17,
+          "words": 390,
+          "chars": 1980
+        },
+        {
+          "session_id": "session_13",
+          "turn_count": 16,
+          "words": 595,
+          "chars": 3101
+        },
+        {
+          "session_id": "session_14",
+          "turn_count": 27,
+          "words": 683,
+          "chars": 3651
+        },
+        {
+          "session_id": "session_15",
+          "turn_count": 19,
+          "words": 448,
+          "chars": 2303
+        },
+        {
+          "session_id": "session_16",
+          "turn_count": 19,
+          "words": 426,
+          "chars": 2211
+        },
+        {
+          "session_id": "session_17",
+          "turn_count": 21,
+          "words": 459,
+          "chars": 2348
+        },
+        {
+          "session_id": "session_18",
+          "turn_count": 22,
+          "words": 542,
+          "chars": 2873
+        },
+        {
+          "session_id": "session_19",
+          "turn_count": 30,
+          "words": 645,
+          "chars": 3519
+        },
+        {
+          "session_id": "session_2",
+          "turn_count": 26,
+          "words": 474,
+          "chars": 2473
+        },
+        {
+          "session_id": "session_20",
+          "turn_count": 40,
+          "words": 830,
+          "chars": 4353
+        },
+        {
+          "session_id": "session_21",
+          "turn_count": 18,
+          "words": 337,
+          "chars": 1679
+        },
+        {
+          "session_id": "session_22",
+          "turn_count": 13,
+          "words": 497,
+          "chars": 2728
+        },
+        {
+          "session_id": "session_23",
+          "turn_count": 28,
+          "words": 704,
+          "chars": 3680
+        },
+        {
+          "session_id": "session_24",
+          "turn_count": 22,
+          "words": 425,
+          "chars": 2174
+        },
+        {
+          "session_id": "session_25",
+          "turn_count": 16,
+          "words": 427,
+          "chars": 2217
+        },
+        {
+          "session_id": "session_26",
+          "turn_count": 47,
+          "words": 833,
+          "chars": 4386
+        },
+        {
+          "session_id": "session_27",
+          "turn_count": 18,
+          "words": 490,
+          "chars": 2431
+        },
+        {
+          "session_id": "session_28",
+          "turn_count": 18,
+          "words": 516,
+          "chars": 2674
+        },
+        {
+          "session_id": "session_3",
+          "turn_count": 31,
+          "words": 622,
+          "chars": 3278
+        },
+        {
+          "session_id": "session_4",
+          "turn_count": 30,
+          "words": 674,
+          "chars": 3554
+        },
+        {
+          "session_id": "session_5",
+          "turn_count": 22,
+          "words": 445,
+          "chars": 2317
+        },
+        {
+          "session_id": "session_6",
+          "turn_count": 16,
+          "words": 412,
+          "chars": 2150
+        },
+        {
+          "session_id": "session_7",
+          "turn_count": 13,
+          "words": 326,
+          "chars": 1740
+        },
+        {
+          "session_id": "session_8",
+          "turn_count": 28,
+          "words": 640,
+          "chars": 3393
+        },
+        {
+          "session_id": "session_9",
+          "turn_count": 27,
+          "words": 565,
+          "chars": 3015
+        }
+      ]
+    },
+    {
+      "sample_id": "conv-47",
+      "sessions": [
+        {
+          "session_id": "session_1",
+          "turn_count": 37,
+          "words": 798,
+          "chars": 4245
+        },
+        {
+          "session_id": "session_10",
+          "turn_count": 15,
+          "words": 328,
+          "chars": 1738
+        },
+        {
+          "session_id": "session_11",
+          "turn_count": 19,
+          "words": 494,
+          "chars": 2791
+        },
+        {
+          "session_id": "session_12",
+          "turn_count": 14,
+          "words": 384,
+          "chars": 2177
+        },
+        {
+          "session_id": "session_13",
+          "turn_count": 20,
+          "words": 384,
+          "chars": 2075
+        },
+        {
+          "session_id": "session_14",
+          "turn_count": 34,
+          "words": 654,
+          "chars": 3548
+        },
+        {
+          "session_id": "session_15",
+          "turn_count": 19,
+          "words": 445,
+          "chars": 2326
+        },
+        {
+          "session_id": "session_16",
+          "turn_count": 16,
+          "words": 347,
+          "chars": 1889
+        },
+        {
+          "session_id": "session_17",
+          "turn_count": 37,
+          "words": 734,
+          "chars": 3929
+        },
+        {
+          "session_id": "session_18",
+          "turn_count": 20,
+          "words": 411,
+          "chars": 2138
+        },
+        {
+          "session_id": "session_19",
+          "turn_count": 17,
+          "words": 321,
+          "chars": 1793
+        },
+        {
+          "session_id": "session_2",
+          "turn_count": 21,
+          "words": 467,
+          "chars": 2597
+        },
+        {
+          "session_id": "session_20",
+          "turn_count": 22,
+          "words": 660,
+          "chars": 3661
+        },
+        {
+          "session_id": "session_21",
+          "turn_count": 19,
+          "words": 352,
+          "chars": 1948
+        },
+        {
+          "session_id": "session_22",
+          "turn_count": 19,
+          "words": 480,
+          "chars": 2727
+        },
+        {
+          "session_id": "session_23",
+          "turn_count": 21,
+          "words": 488,
+          "chars": 2553
+        },
+        {
+          "session_id": "session_24",
+          "turn_count": 21,
+          "words": 479,
+          "chars": 2507
+        },
+        {
+          "session_id": "session_25",
+          "turn_count": 25,
+          "words": 587,
+          "chars": 3216
+        },
+        {
+          "session_id": "session_26",
+          "turn_count": 15,
+          "words": 357,
+          "chars": 1912
+        },
+        {
+          "session_id": "session_27",
+          "turn_count": 14,
+          "words": 306,
+          "chars": 1664
+        },
+        {
+          "session_id": "session_28",
+          "turn_count": 35,
+          "words": 716,
+          "chars": 3859
+        },
+        {
+          "session_id": "session_29",
+          "turn_count": 16,
+          "words": 364,
+          "chars": 1981
+        },
+        {
+          "session_id": "session_3",
+          "turn_count": 23,
+          "words": 498,
+          "chars": 2761
+        },
+        {
+          "session_id": "session_30",
+          "turn_count": 19,
+          "words": 361,
+          "chars": 1971
+        },
+        {
+          "session_id": "session_31",
+          "turn_count": 25,
+          "words": 488,
+          "chars": 2575
+        },
+        {
+          "session_id": "session_4",
+          "turn_count": 25,
+          "words": 494,
+          "chars": 2651
+        },
+        {
+          "session_id": "session_5",
+          "turn_count": 16,
+          "words": 319,
+          "chars": 1664
+        },
+        {
+          "session_id": "session_6",
+          "turn_count": 19,
+          "words": 544,
+          "chars": 2955
+        },
+        {
+          "session_id": "session_7",
+          "turn_count": 21,
+          "words": 442,
+          "chars": 2427
+        },
+        {
+          "session_id": "session_8",
+          "turn_count": 40,
+          "words": 739,
+          "chars": 4156
+        },
+        {
+          "session_id": "session_9",
+          "turn_count": 25,
+          "words": 466,
+          "chars": 2485
+        }
+      ]
+    },
+    {
+      "sample_id": "conv-48",
+      "sessions": [
+        {
+          "session_id": "session_1",
+          "turn_count": 18,
+          "words": 314,
+          "chars": 1641
+        },
+        {
+          "session_id": "session_10",
+          "turn_count": 24,
+          "words": 468,
+          "chars": 2555
+        },
+        {
+          "session_id": "session_11",
+          "turn_count": 14,
+          "words": 323,
+          "chars": 1741
+        },
+        {
+          "session_id": "session_12",
+          "turn_count": 16,
+          "words": 359,
+          "chars": 1891
+        },
+        {
+          "session_id": "session_13",
+          "turn_count": 27,
+          "words": 471,
+          "chars": 2564
+        },
+        {
+          "session_id": "session_14",
+          "turn_count": 23,
+          "words": 335,
+          "chars": 1825
+        },
+        {
+          "session_id": "session_15",
+          "turn_count": 39,
+          "words": 868,
+          "chars": 4723
+        },
+        {
+          "session_id": "session_16",
+          "turn_count": 20,
+          "words": 429,
+          "chars": 2298
+        },
+        {
+          "session_id": "session_17",
+          "turn_count": 15,
+          "words": 272,
+          "chars": 1539
+        },
+        {
+          "session_id": "session_18",
+          "turn_count": 15,
+          "words": 357,
+          "chars": 1932
+        },
+        {
+          "session_id": "session_19",
+          "turn_count": 24,
+          "words": 650,
+          "chars": 3475
+        },
+        {
+          "session_id": "session_2",
+          "turn_count": 32,
+          "words": 528,
+          "chars": 2688
+        },
+        {
+          "session_id": "session_20",
+          "turn_count": 26,
+          "words": 427,
+          "chars": 2244
+        },
+        {
+          "session_id": "session_21",
+          "turn_count": 17,
+          "words": 402,
+          "chars": 2217
+        },
+        {
+          "session_id": "session_22",
+          "turn_count": 30,
+          "words": 797,
+          "chars": 4570
+        },
+        {
+          "session_id": "session_23",
+          "turn_count": 32,
+          "words": 554,
+          "chars": 2929
+        },
+        {
+          "session_id": "session_24",
+          "turn_count": 15,
+          "words": 389,
+          "chars": 2045
+        },
+        {
+          "session_id": "session_25",
+          "turn_count": 20,
+          "words": 229,
+          "chars": 1237
+        },
+        {
+          "session_id": "session_26",
+          "turn_count": 21,
+          "words": 330,
+          "chars": 1697
+        },
+        {
+          "session_id": "session_27",
+          "turn_count": 13,
+          "words": 380,
+          "chars": 2128
+        },
+        {
+          "session_id": "session_28",
+          "turn_count": 30,
+          "words": 568,
+          "chars": 3005
+        },
+        {
+          "session_id": "session_29",
+          "turn_count": 34,
+          "words": 621,
+          "chars": 3269
+        },
+        {
+          "session_id": "session_3",
+          "turn_count": 15,
+          "words": 231,
+          "chars": 1279
+        },
+        {
+          "session_id": "session_30",
+          "turn_count": 18,
+          "words": 448,
+          "chars": 2449
+        },
+        {
+          "session_id": "session_4",
+          "turn_count": 44,
+          "words": 1006,
+          "chars": 5450
+        },
+        {
+          "session_id": "session_5",
+          "turn_count": 17,
+          "words": 345,
+          "chars": 1902
+        },
+        {
+          "session_id": "session_6",
+          "turn_count": 16,
+          "words": 273,
+          "chars": 1392
+        },
+        {
+          "session_id": "session_7",
+          "turn_count": 23,
+          "words": 476,
+          "chars": 2642
+        },
+        {
+          "session_id": "session_8",
+          "turn_count": 23,
+          "words": 406,
+          "chars": 2147
+        },
+        {
+          "session_id": "session_9",
+          "turn_count": 20,
+          "words": 317,
+          "chars": 1686
+        }
+      ]
+    },
+    {
+      "sample_id": "conv-49",
+      "sessions": [
+        {
+          "session_id": "session_1",
+          "turn_count": 22,
+          "words": 339,
+          "chars": 1718
+        },
+        {
+          "session_id": "session_10",
+          "turn_count": 14,
+          "words": 385,
+          "chars": 2078
+        },
+        {
+          "session_id": "session_11",
+          "turn_count": 20,
+          "words": 569,
+          "chars": 3106
+        },
+        {
+          "session_id": "session_12",
+          "turn_count": 17,
+          "words": 377,
+          "chars": 2043
+        },
+        {
+          "session_id": "session_13",
+          "turn_count": 16,
+          "words": 339,
+          "chars": 1787
+        },
+        {
+          "session_id": "session_14",
+          "turn_count": 16,
+          "words": 457,
+          "chars": 2500
+        },
+        {
+          "session_id": "session_15",
+          "turn_count": 18,
+          "words": 308,
+          "chars": 1706
+        },
+        {
+          "session_id": "session_16",
+          "turn_count": 24,
+          "words": 633,
+          "chars": 3370
+        },
+        {
+          "session_id": "session_17",
+          "turn_count": 28,
+          "words": 512,
+          "chars": 2723
+        },
+        {
+          "session_id": "session_18",
+          "turn_count": 15,
+          "words": 333,
+          "chars": 1856
+        },
+        {
+          "session_id": "session_19",
+          "turn_count": 15,
+          "words": 377,
+          "chars": 2097
+        },
+        {
+          "session_id": "session_2",
+          "turn_count": 17,
+          "words": 432,
+          "chars": 2360
+        },
+        {
+          "session_id": "session_20",
+          "turn_count": 17,
+          "words": 376,
+          "chars": 2092
+        },
+        {
+          "session_id": "session_21",
+          "turn_count": 22,
+          "words": 521,
+          "chars": 2819
+        },
+        {
+          "session_id": "session_22",
+          "turn_count": 21,
+          "words": 412,
+          "chars": 2255
+        },
+        {
+          "session_id": "session_23",
+          "turn_count": 33,
+          "words": 617,
+          "chars": 3509
+        },
+        {
+          "session_id": "session_24",
+          "turn_count": 24,
+          "words": 597,
+          "chars": 3262
+        },
+        {
+          "session_id": "session_25",
+          "turn_count": 20,
+          "words": 507,
+          "chars": 2755
+        },
+        {
+          "session_id": "session_3",
+          "turn_count": 18,
+          "words": 393,
+          "chars": 2188
+        },
+        {
+          "session_id": "session_4",
+          "turn_count": 20,
+          "words": 381,
+          "chars": 2110
+        },
+        {
+          "session_id": "session_5",
+          "turn_count": 25,
+          "words": 499,
+          "chars": 2755
+        },
+        {
+          "session_id": "session_6",
+          "turn_count": 19,
+          "words": 473,
+          "chars": 2656
+        },
+        {
+          "session_id": "session_7",
+          "turn_count": 16,
+          "words": 468,
+          "chars": 2474
+        },
+        {
+          "session_id": "session_8",
+          "turn_count": 33,
+          "words": 644,
+          "chars": 3480
+        },
+        {
+          "session_id": "session_9",
+          "turn_count": 19,
+          "words": 501,
+          "chars": 2731
+        }
+      ]
+    },
+    {
+      "sample_id": "conv-50",
+      "sessions": [
+        {
+          "session_id": "session_1",
+          "turn_count": 19,
+          "words": 375,
+          "chars": 2024
+        },
+        {
+          "session_id": "session_10",
+          "turn_count": 17,
+          "words": 481,
+          "chars": 2644
+        },
+        {
+          "session_id": "session_11",
+          "turn_count": 14,
+          "words": 502,
+          "chars": 2806
+        },
+        {
+          "session_id": "session_12",
+          "turn_count": 17,
+          "words": 468,
+          "chars": 2553
+        },
+        {
+          "session_id": "session_13",
+          "turn_count": 19,
+          "words": 447,
+          "chars": 2491
+        },
+        {
+          "session_id": "session_14",
+          "turn_count": 16,
+          "words": 423,
+          "chars": 2264
+        },
+        {
+          "session_id": "session_15",
+          "turn_count": 15,
+          "words": 379,
+          "chars": 2071
+        },
+        {
+          "session_id": "session_16",
+          "turn_count": 25,
+          "words": 532,
+          "chars": 2804
+        },
+        {
+          "session_id": "session_17",
+          "turn_count": 10,
+          "words": 253,
+          "chars": 1354
+        },
+        {
+          "session_id": "session_18",
+          "turn_count": 16,
+          "words": 427,
+          "chars": 2342
+        },
+        {
+          "session_id": "session_19",
+          "turn_count": 12,
+          "words": 385,
+          "chars": 2066
+        },
+        {
+          "session_id": "session_2",
+          "turn_count": 21,
+          "words": 447,
+          "chars": 2395
+        },
+        {
+          "session_id": "session_20",
+          "turn_count": 17,
+          "words": 437,
+          "chars": 2311
+        },
+        {
+          "session_id": "session_21",
+          "turn_count": 18,
+          "words": 527,
+          "chars": 2883
+        },
+        {
+          "session_id": "session_22",
+          "turn_count": 14,
+          "words": 399,
+          "chars": 2146
+        },
+        {
+          "session_id": "session_23",
+          "turn_count": 18,
+          "words": 620,
+          "chars": 3412
+        },
+        {
+          "session_id": "session_24",
+          "turn_count": 23,
+          "words": 624,
+          "chars": 3371
+        },
+        {
+          "session_id": "session_25",
+          "turn_count": 31,
+          "words": 837,
+          "chars": 4669
+        },
+        {
+          "session_id": "session_26",
+          "turn_count": 15,
+          "words": 476,
+          "chars": 2551
+        },
+        {
+          "session_id": "session_27",
+          "turn_count": 13,
+          "words": 349,
+          "chars": 1909
+        },
+        {
+          "session_id": "session_28",
+          "turn_count": 43,
+          "words": 938,
+          "chars": 5096
+        },
+        {
+          "session_id": "session_29",
+          "turn_count": 18,
+          "words": 502,
+          "chars": 2827
+        },
+        {
+          "session_id": "session_3",
+          "turn_count": 18,
+          "words": 497,
+          "chars": 2657
+        },
+        {
+          "session_id": "session_30",
+          "turn_count": 24,
+          "words": 595,
+          "chars": 3251
+        },
+        {
+          "session_id": "session_4",
+          "turn_count": 28,
+          "words": 614,
+          "chars": 3299
+        },
+        {
+          "session_id": "session_5",
+          "turn_count": 15,
+          "words": 456,
+          "chars": 2523
+        },
+        {
+          "session_id": "session_6",
+          "turn_count": 18,
+          "words": 419,
+          "chars": 2284
+        },
+        {
+          "session_id": "session_7",
+          "turn_count": 19,
+          "words": 539,
+          "chars": 2957
+        },
+        {
+          "session_id": "session_8",
+          "turn_count": 14,
+          "words": 422,
+          "chars": 2284
+        },
+        {
+          "session_id": "session_9",
+          "turn_count": 21,
+          "words": 467,
+          "chars": 2466
+        }
+      ]
+    }
+  ]
+}

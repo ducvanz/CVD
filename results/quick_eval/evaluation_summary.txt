@@ -1,0 +1,15 @@
+============================================================
+EVALUATION REPORT — Compression-Centric Pipeline
+============================================================
+Total Questions: 0
+Overall BLEU:     0.0000
+Overall F1:       0.0000
+Overall LLM Score:0.0000
+
+Results by Category:
+============================================================
+
+RAGAS Metrics:
+  Context Recall:    0.0000
+  Context Precision: 0.0000
+  N evaluated:       0

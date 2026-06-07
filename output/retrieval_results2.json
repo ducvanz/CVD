@@ -1,0 +1,7207 @@
+[
+  {
+    "sample_id": "conv-26",
+    "question": "When did Caroline go to the LGBTQ support group?",
+    "answer": "7 May 2023",
+    "evidence": [
+      "D1:3"
+    ],
+    "category": 2,
+    "eval": {
+      "gold_sections": [
+        1
+      ],
+      "retrieved_sections": [
+        1,
+        10
+      ],
+      "matched_sections": [
+        1
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_1",
+        "date_time": "1:56 pm on 8 May, 2023",
+        "score": 0.6478878259658813
+      },
+      {
+        "session_id": "session_10",
+        "date_time": "8:56 pm on 20 July, 2023",
+        "score": 0.6461259126663208
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "When did Melanie paint a sunrise?",
+    "answer": 2022,
+    "evidence": [
+      "D1:12"
+    ],
+    "category": 2,
+    "eval": {
+      "gold_sections": [
+        1
+      ],
+      "retrieved_sections": [
+        1,
+        17
+      ],
+      "matched_sections": [
+        1
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_17",
+        "date_time": "10:31 am on 13 October, 2023",
+        "score": 0.4961170256137848
+      },
+      {
+        "session_id": "session_1",
+        "date_time": "1:56 pm on 8 May, 2023",
+        "score": 0.5200289487838745
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What fields would Caroline be likely to pursue in her educaton?",
+    "answer": "Psychology, counseling certification",
+    "evidence": [
+      "D1:9",
+      "D1:11"
+    ],
+    "category": 3,
+    "eval": {
+      "gold_sections": [
+        1
+      ],
+      "retrieved_sections": [
+        1
+      ],
+      "matched_sections": [
+        1
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_1",
+        "date_time": "1:56 pm on 8 May, 2023",
+        "score": 0.5556116104125977
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What did Caroline research?",
+    "answer": "Adoption agencies",
+    "evidence": [
+      "D2:8"
+    ],
+    "category": 1,
+    "eval": {
+      "gold_sections": [
+        2
+      ],
+      "retrieved_sections": [
+        1,
+        6,
+        7,
+        12,
+        14
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_1",
+        "date_time": "1:56 pm on 8 May, 2023",
+        "score": 0.5250464677810669
+      },
+      {
+        "session_id": "session_7",
+        "date_time": "4:33 pm on 12 July, 2023",
+        "score": 0.5670467019081116
+      },
+      {
+        "session_id": "session_12",
+        "date_time": "1:50 pm on 17 August, 2023",
+        "score": 0.5240222215652466
+      },
+      {
+        "session_id": "session_6",
+        "date_time": "8:18 pm on 6 July, 2023",
+        "score": 0.5451616048812866
+      },
+      {
+        "session_id": "session_14",
+        "date_time": "1:33 pm on 25 August, 2023",
+        "score": 0.5541006326675415
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What is Caroline's identity?",
+    "answer": "Transgender woman",
+    "evidence": [
+      "D1:5"
+    ],
+    "category": 1,
+    "eval": {
+      "gold_sections": [
+        1
+      ],
+      "retrieved_sections": [
+        16,
+        17
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_17",
+        "date_time": "10:31 am on 13 October, 2023",
+        "score": 0.517212986946106
+      },
+      {
+        "session_id": "session_16",
+        "date_time": "12:09 am on 13 September, 2023",
+        "score": 0.534858226776123
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "When did Melanie run a charity race?",
+    "answer": "The sunday before 25 May 2023",
+    "evidence": [
+      "D2:1"
+    ],
+    "category": 2,
+    "eval": {
+      "gold_sections": [
+        2
+      ],
+      "retrieved_sections": [
+        2
+      ],
+      "matched_sections": [
+        2
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_2",
+        "date_time": "1:14 pm on 25 May, 2023",
+        "score": 0.5714949369430542
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "When is Melanie planning on going camping?",
+    "answer": "June 2023",
+    "evidence": [
+      "D2:7"
+    ],
+    "category": 2,
+    "eval": {
+      "gold_sections": [
+        2
+      ],
+      "retrieved_sections": [
+        12,
+        16,
+        18
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_18",
+        "date_time": "6:55 pm on 20 October, 2023",
+        "score": 0.6038217544555664
+      },
+      {
+        "session_id": "session_12",
+        "date_time": "1:50 pm on 17 August, 2023",
+        "score": 0.4884403347969055
+      },
+      {
+        "session_id": "session_16",
+        "date_time": "12:09 am on 13 September, 2023",
+        "score": 0.5484023094177246
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What is Caroline's relationship status?",
+    "answer": "Single",
+    "evidence": [
+      "D3:13",
+      "D2:14"
+    ],
+    "category": 1,
+    "eval": {
+      "gold_sections": [
+        2,
+        3
+      ],
+      "retrieved_sections": [
+        4,
+        6,
+        16
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_4",
+        "date_time": "10:37 am on 27 June, 2023",
+        "score": 0.5439409017562866
+      },
+      {
+        "session_id": "session_16",
+        "date_time": "12:09 am on 13 September, 2023",
+        "score": 0.5360878109931946
+      },
+      {
+        "session_id": "session_6",
+        "date_time": "8:18 pm on 6 July, 2023",
+        "score": 0.5357867479324341
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "When did Caroline give a speech at a school?",
+    "answer": "The week before 9 June 2023",
+    "evidence": [
+      "D3:1"
+    ],
+    "category": 2,
+    "eval": {
+      "gold_sections": [
+        3
+      ],
+      "retrieved_sections": [
+        3
+      ],
+      "matched_sections": [
+        3
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_3",
+        "date_time": "7:55 pm on 9 June, 2023",
+        "score": 0.49483686685562134
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "When did Caroline meet up with her friends, family, and mentors?",
+    "answer": "The week before 9 June 2023",
+    "evidence": [
+      "D3:11"
+    ],
+    "category": 2,
+    "eval": {
+      "gold_sections": [
+        3
+      ],
+      "retrieved_sections": [
+        4,
+        6,
+        8,
+        10
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_4",
+        "date_time": "10:37 am on 27 June, 2023",
+        "score": 0.5391349792480469
+      },
+      {
+        "session_id": "session_10",
+        "date_time": "8:56 pm on 20 July, 2023",
+        "score": 0.5619329214096069
+      },
+      {
+        "session_id": "session_8",
+        "date_time": "1:51 pm on 15 July, 2023",
+        "score": 0.5452580451965332
+      },
+      {
+        "session_id": "session_6",
+        "date_time": "8:18 pm on 6 July, 2023",
+        "score": 0.5614480972290039
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "How long has Caroline had her current group of friends for?",
+    "answer": "4 years",
+    "evidence": [
+      "D3:13"
+    ],
+    "category": 2,
+    "eval": {
+      "gold_sections": [
+        3
+      ],
+      "retrieved_sections": [
+        1,
+        4,
+        6,
+        10,
+        12
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_10",
+        "date_time": "8:56 pm on 20 July, 2023",
+        "score": 0.5302433967590332
+      },
+      {
+        "session_id": "session_4",
+        "date_time": "10:37 am on 27 June, 2023",
+        "score": 0.4970363974571228
+      },
+      {
+        "session_id": "session_1",
+        "date_time": "1:56 pm on 8 May, 2023",
+        "score": 0.5003691911697388
+      },
+      {
+        "session_id": "session_12",
+        "date_time": "1:50 pm on 17 August, 2023",
+        "score": 0.4826437830924988
+      },
+      {
+        "session_id": "session_6",
+        "date_time": "8:18 pm on 6 July, 2023",
+        "score": 0.49384772777557373
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "Where did Caroline move from 4 years ago?",
+    "answer": "Sweden",
+    "evidence": [
+      "D3:13",
+      "D4:3"
+    ],
+    "category": 1,
+    "eval": {
+      "gold_sections": [
+        3,
+        4
+      ],
+      "retrieved_sections": [
+        4,
+        6,
+        10,
+        13,
+        15
+      ],
+      "matched_sections": [
+        4
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 0.5
+    },
+    "retrieved": [
+      {
+        "session_id": "session_4",
+        "date_time": "10:37 am on 27 June, 2023",
+        "score": 0.5393306016921997
+      },
+      {
+        "session_id": "session_6",
+        "date_time": "8:18 pm on 6 July, 2023",
+        "score": 0.5205333828926086
+      },
+      {
+        "session_id": "session_13",
+        "date_time": "3:31 pm on 23 August, 2023",
+        "score": 0.5167100429534912
+      },
+      {
+        "session_id": "session_15",
+        "date_time": "3:19 pm on 28 August, 2023",
+        "score": 0.5225489735603333
+      },
+      {
+        "session_id": "session_10",
+        "date_time": "8:56 pm on 20 July, 2023",
+        "score": 0.5240011215209961
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "How long ago was Caroline's 18th birthday?",
+    "answer": "10 years ago",
+    "evidence": [
+      "D4:5"
+    ],
+    "category": 2,
+    "eval": {
+      "gold_sections": [
+        4
+      ],
+      "retrieved_sections": [
+        4,
+        11,
+        13
+      ],
+      "matched_sections": [
+        4
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_11",
+        "date_time": "2:24 pm on 14 August, 2023",
+        "score": 0.5233290791511536
+      },
+      {
+        "session_id": "session_4",
+        "date_time": "10:37 am on 27 June, 2023",
+        "score": 0.43953371047973633
+      },
+      {
+        "session_id": "session_13",
+        "date_time": "3:31 pm on 23 August, 2023",
+        "score": 0.46440428495407104
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What career path has Caroline decided to persue?",
+    "answer": "counseling or mental health for Transgender people",
+    "evidence": [
+      "D4:13",
+      "D1:11"
+    ],
+    "category": 1,
+    "eval": {
+      "gold_sections": [
+        1,
+        4
+      ],
+      "retrieved_sections": [
+        1,
+        6
+      ],
+      "matched_sections": [
+        1
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 0.5
+    },
+    "retrieved": [
+      {
+        "session_id": "session_1",
+        "date_time": "1:56 pm on 8 May, 2023",
+        "score": 0.5905027389526367
+      },
+      {
+        "session_id": "session_6",
+        "date_time": "8:18 pm on 6 July, 2023",
+        "score": 0.5750235915184021
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "Would Caroline still want to pursue counseling as a career if she hadn't received support growing up?",
+    "answer": "Likely no",
+    "evidence": [
+      "D4:15",
+      "D3:5"
+    ],
+    "category": 3,
+    "eval": {
+      "gold_sections": [
+        3,
+        4
+      ],
+      "retrieved_sections": [
+        1,
+        6
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_1",
+        "date_time": "1:56 pm on 8 May, 2023",
+        "score": 0.5488765239715576
+      },
+      {
+        "session_id": "session_6",
+        "date_time": "8:18 pm on 6 July, 2023",
+        "score": 0.525958240032196
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What activities does Melanie partake in?",
+    "answer": "pottery, camping, painting, swimming",
+    "evidence": [
+      "D5:4",
+      "D9:1",
+      "D1:12",
+      "D1:18"
+    ],
+    "category": 1,
+    "eval": {
+      "gold_sections": [
+        1,
+        5,
+        9
+      ],
+      "retrieved_sections": [
+        8,
+        16
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_8",
+        "date_time": "1:51 pm on 15 July, 2023",
+        "score": 0.6662764549255371
+      },
+      {
+        "session_id": "session_16",
+        "date_time": "12:09 am on 13 September, 2023",
+        "score": 0.6480355262756348
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "When did Melanie sign up for a pottery class?",
+    "answer": "2 July 2023",
+    "evidence": [
+      "D5:4"
+    ],
+    "category": 2,
+    "eval": {
+      "gold_sections": [
+        5
+      ],
+      "retrieved_sections": [
+        5,
+        14
+      ],
+      "matched_sections": [
+        5
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_5",
+        "date_time": "1:36 pm on 3 July, 2023",
+        "score": 0.5741382837295532
+      },
+      {
+        "session_id": "session_14",
+        "date_time": "1:33 pm on 25 August, 2023",
+        "score": 0.4916607737541199
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "When is Caroline going to the transgender conference?",
+    "answer": "July 2023",
+    "evidence": [
+      "D5:13"
+    ],
+    "category": 2,
+    "eval": {
+      "gold_sections": [
+        5
+      ],
+      "retrieved_sections": [
+        3,
+        5,
+        7
+      ],
+      "matched_sections": [
+        5
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_3",
+        "date_time": "7:55 pm on 9 June, 2023",
+        "score": 0.6182430982589722
+      },
+      {
+        "session_id": "session_5",
+        "date_time": "1:36 pm on 3 July, 2023",
+        "score": 0.5697880983352661
+      },
+      {
+        "session_id": "session_7",
+        "date_time": "4:33 pm on 12 July, 2023",
+        "score": 0.5759276151657104
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "Where has Melanie camped?",
+    "answer": "beach, mountains, forest",
+    "evidence": [
+      "D6:16",
+      "D4:6",
+      "D8:32"
+    ],
+    "category": 1,
+    "eval": {
+      "gold_sections": [
+        4,
+        6,
+        8
+      ],
+      "retrieved_sections": [
+        10,
+        18
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_18",
+        "date_time": "6:55 pm on 20 October, 2023",
+        "score": 0.6014446020126343
+      },
+      {
+        "session_id": "session_10",
+        "date_time": "8:56 pm on 20 July, 2023",
+        "score": 0.5712635517120361
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What do Melanie's kids like?",
+    "answer": "dinosaurs, nature",
+    "evidence": [
+      "D6:6",
+      "D4:8"
+    ],
+    "category": 1,
+    "eval": {
+      "gold_sections": [
+        4,
+        6
+      ],
+      "retrieved_sections": [
+        6,
+        8
+      ],
+      "matched_sections": [
+        6
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 0.5
+    },
+    "retrieved": [
+      {
+        "session_id": "session_8",
+        "date_time": "1:51 pm on 15 July, 2023",
+        "score": 0.6250014305114746
+      },
+      {
+        "session_id": "session_6",
+        "date_time": "8:18 pm on 6 July, 2023",
+        "score": 0.6254688501358032
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "When did Melanie go to the museum?",
+    "answer": "5 July 2023",
+    "evidence": [
+      "D6:4"
+    ],
+    "category": 2,
+    "eval": {
+      "gold_sections": [
+        6
+      ],
+      "retrieved_sections": [
+        6
+      ],
+      "matched_sections": [
+        6
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_6",
+        "date_time": "8:18 pm on 6 July, 2023",
+        "score": 0.5628435611724854
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "When did Caroline have a picnic?",
+    "answer": "The week before 6 July 2023",
+    "evidence": [
+      "D6:11"
+    ],
+    "category": 2,
+    "eval": {
+      "gold_sections": [
+        6
+      ],
+      "retrieved_sections": [
+        10
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_10",
+        "date_time": "8:56 pm on 20 July, 2023",
+        "score": 0.4973829686641693
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "Would Caroline likely have Dr. Seuss books on her bookshelf?",
+    "answer": "Yes, since she collects classic children's books",
+    "evidence": [
+      "D6:9"
+    ],
+    "category": 3,
+    "eval": {
+      "gold_sections": [
+        6
+      ],
+      "retrieved_sections": [
+        4,
+        6,
+        12,
+        13,
+        17
+      ],
+      "matched_sections": [
+        6
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_6",
+        "date_time": "8:18 pm on 6 July, 2023",
+        "score": 0.388663649559021
+      },
+      {
+        "session_id": "session_4",
+        "date_time": "10:37 am on 27 June, 2023",
+        "score": 0.38081294298171997
+      },
+      {
+        "session_id": "session_13",
+        "date_time": "3:31 pm on 23 August, 2023",
+        "score": 0.3920976519584656
+      },
+      {
+        "session_id": "session_17",
+        "date_time": "10:31 am on 13 October, 2023",
+        "score": 0.3767777979373932
+      },
+      {
+        "session_id": "session_12",
+        "date_time": "1:50 pm on 17 August, 2023",
+        "score": 0.4105154871940613
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What books has Melanie read?",
+    "answer": "\"Nothing is Impossible\", \"Charlotte's Web\"",
+    "evidence": [
+      "D7:8",
+      "D6:10"
+    ],
+    "category": 1,
+    "eval": {
+      "gold_sections": [
+        6,
+        7
+      ],
+      "retrieved_sections": [
+        17
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_17",
+        "date_time": "10:31 am on 13 October, 2023",
+        "score": 0.560021162033081
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What does Melanie do to destress?",
+    "answer": "Running, pottery",
+    "evidence": [
+      "D7:22",
+      "D5:4"
+    ],
+    "category": 1,
+    "eval": {
+      "gold_sections": [
+        5,
+        7
+      ],
+      "retrieved_sections": [
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      "matched_sections": [
+        5,
+        7
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_1",
+        "date_time": "1:56 pm on 8 May, 2023",
+        "score": 0.5598655343055725
+      },
+      {
+        "session_id": "session_5",
+        "date_time": "1:36 pm on 3 July, 2023",
+        "score": 0.5698357820510864
+      },
+      {
+        "session_id": "session_4",
+        "date_time": "10:37 am on 27 June, 2023",
+        "score": 0.5332779884338379
+      },
+      {
+        "session_id": "session_6",
+        "date_time": "8:18 pm on 6 July, 2023",
+        "score": 0.591280460357666
+      },
+      {
+        "session_id": "session_7",
+        "date_time": "4:33 pm on 12 July, 2023",
+        "score": 0.567870020866394
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "When did Caroline go to the LGBTQ conference?",
+    "answer": "10 July 2023",
+    "evidence": [
+      "D7:1"
+    ],
+    "category": 2,
+    "eval": {
+      "gold_sections": [
+        7
+      ],
+      "retrieved_sections": [
+        3,
+        5,
+        7
+      ],
+      "matched_sections": [
+        7
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_5",
+        "date_time": "1:36 pm on 3 July, 2023",
+        "score": 0.5738805532455444
+      },
+      {
+        "session_id": "session_7",
+        "date_time": "4:33 pm on 12 July, 2023",
+        "score": 0.6147632598876953
+      },
+      {
+        "session_id": "session_3",
+        "date_time": "7:55 pm on 9 June, 2023",
+        "score": 0.6117681860923767
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "When did Melanie read the book \"nothing is impossible\"?",
+    "answer": 2022,
+    "evidence": [
+      "D7:8"
+    ],
+    "category": 2,
+    "eval": {
+      "gold_sections": [
+        7
+      ],
+      "retrieved_sections": [
+        17
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_17",
+        "date_time": "10:31 am on 13 October, 2023",
+        "score": 0.4382261633872986
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "Would Caroline pursue writing as a career option?",
+    "answer": "LIkely no; though she likes reading, she wants to be a counselor",
+    "evidence": [
+      "D7:5",
+      "D7:9"
+    ],
+    "category": 3,
+    "eval": {
+      "gold_sections": [
+        7
+      ],
+      "retrieved_sections": [
+        1
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_1",
+        "date_time": "1:56 pm on 8 May, 2023",
+        "score": 0.5591123700141907
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "When did Caroline go to the adoption meeting?",
+    "answer": "The friday before 15 July 2023",
+    "evidence": [
+      "D8:9"
+    ],
+    "category": 2,
+    "eval": {
+      "gold_sections": [
+        8
+      ],
+      "retrieved_sections": [
+        8,
+        13,
+        17,
+        19
+      ],
+      "matched_sections": [
+        8
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_19",
+        "date_time": "9:55 am on 22 October, 2023",
+        "score": 0.5702095031738281
+      },
+      {
+        "session_id": "session_13",
+        "date_time": "3:31 pm on 23 August, 2023",
+        "score": 0.5761010646820068
+      },
+      {
+        "session_id": "session_8",
+        "date_time": "1:51 pm on 15 July, 2023",
+        "score": 0.5182170271873474
+      },
+      {
+        "session_id": "session_17",
+        "date_time": "10:31 am on 13 October, 2023",
+        "score": 0.599392831325531
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "When did Melanie go to the pottery workshop?",
+    "answer": "The Friday before 15 July 2023",
+    "evidence": [
+      "D8:2"
+    ],
+    "category": 2,
+    "eval": {
+      "gold_sections": [
+        8
+      ],
+      "retrieved_sections": [
+        8
+      ],
+      "matched_sections": [
+        8
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_8",
+        "date_time": "1:51 pm on 15 July, 2023",
+        "score": 0.5467395186424255
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "Would Melanie be considered a member of the LGBTQ community?",
+    "answer": "Likely no, she does not refer to herself as part of it",
+    "evidence": [],
+    "category": 3,
+    "eval": {
+      "gold_sections": [],
+      "retrieved_sections": [
+        5,
+        7,
+        12,
+        14,
+        16
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": null
+    },
+    "retrieved": [
+      {
+        "session_id": "session_7",
+        "date_time": "4:33 pm on 12 July, 2023",
+        "score": 0.6192582249641418
+      },
+      {
+        "session_id": "session_16",
+        "date_time": "12:09 am on 13 September, 2023",
+        "score": 0.5595988631248474
+      },
+      {
+        "session_id": "session_5",
+        "date_time": "1:36 pm on 3 July, 2023",
+        "score": 0.5931980609893799
+      },
+      {
+        "session_id": "session_14",
+        "date_time": "1:33 pm on 25 August, 2023",
+        "score": 0.6029890179634094
+      },
+      {
+        "session_id": "session_12",
+        "date_time": "1:50 pm on 17 August, 2023",
+        "score": 0.5868933200836182
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "When did Melanie go camping in June?",
+    "answer": "The week before 27 June 2023",
+    "evidence": [
+      "D4:8"
+    ],
+    "category": 2,
+    "eval": {
+      "gold_sections": [
+        4
+      ],
+      "retrieved_sections": [
+        10,
+        18
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_18",
+        "date_time": "6:55 pm on 20 October, 2023",
+        "score": 0.6161667108535767
+      },
+      {
+        "session_id": "session_10",
+        "date_time": "8:56 pm on 20 July, 2023",
+        "score": 0.5634633898735046
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What LGBTQ+ events has Caroline participated in?",
+    "answer": "Pride parade, school speech, support group",
+    "evidence": [
+      "D5:1",
+      "D8:17",
+      "D3:1",
+      "D1:3"
+    ],
+    "category": 1,
+    "eval": {
+      "gold_sections": [
+        1,
+        3,
+        5,
+        8
+      ],
+      "retrieved_sections": [
+        3,
+        5,
+        9,
+        10
+      ],
+      "matched_sections": [
+        3,
+        5
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 0.5
+    },
+    "retrieved": [
+      {
+        "session_id": "session_5",
+        "date_time": "1:36 pm on 3 July, 2023",
+        "score": 0.6608607769012451
+      },
+      {
+        "session_id": "session_10",
+        "date_time": "8:56 pm on 20 July, 2023",
+        "score": 0.7052922248840332
+      },
+      {
+        "session_id": "session_9",
+        "date_time": "2:31 pm on 17 July, 2023",
+        "score": 0.695851743221283
+      },
+      {
+        "session_id": "session_3",
+        "date_time": "7:55 pm on 9 June, 2023",
+        "score": 0.6843188405036926
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "When did Caroline go to a pride parade during the summer?",
+    "answer": "The week before 3 July 2023",
+    "evidence": [
+      "D5:1"
+    ],
+    "category": 2,
+    "eval": {
+      "gold_sections": [
+        5
+      ],
+      "retrieved_sections": [
+        10
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_10",
+        "date_time": "8:56 pm on 20 July, 2023",
+        "score": 0.5715913772583008
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What events has Caroline participated in to help children?",
+    "answer": "Mentoring program, school speech",
+    "evidence": [
+      "D9:2",
+      "D3:3"
+    ],
+    "category": 1,
+    "eval": {
+      "gold_sections": [
+        3,
+        9
+      ],
+      "retrieved_sections": [
+        8
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_8",
+        "date_time": "1:51 pm on 15 July, 2023",
+        "score": 0.6054605841636658
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "When did Melanie go camping in July?",
+    "answer": "two weekends before 17 July 2023",
+    "evidence": [
+      "D9:1"
+    ],
+    "category": 2,
+    "eval": {
+      "gold_sections": [
+        9
+      ],
+      "retrieved_sections": [
+        10,
+        18
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_18",
+        "date_time": "6:55 pm on 20 October, 2023",
+        "score": 0.5972030758857727
+      },
+      {
+        "session_id": "session_10",
+        "date_time": "8:56 pm on 20 July, 2023",
+        "score": 0.557439923286438
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "When did Caroline join a mentorship program?",
+    "answer": "The weekend before 17 July 2023",
+    "evidence": [
+      "D9:2"
+    ],
+    "category": 2,
+    "eval": {
+      "gold_sections": [
+        9
+      ],
+      "retrieved_sections": [
+        9
+      ],
+      "matched_sections": [
+        9
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_9",
+        "date_time": "2:31 pm on 17 July, 2023",
+        "score": 0.6050571799278259
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What did Melanie paint recently?",
+    "answer": "sunset",
+    "evidence": [
+      "D8:6; D9:17"
+    ],
+    "category": 1,
+    "eval": {
+      "gold_sections": [
+        8
+      ],
+      "retrieved_sections": [
+        1,
+        8
+      ],
+      "matched_sections": [
+        8
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_8",
+        "date_time": "1:51 pm on 15 July, 2023",
+        "score": 0.5724818706512451
+      },
+      {
+        "session_id": "session_1",
+        "date_time": "1:56 pm on 8 May, 2023",
+        "score": 0.6146085262298584
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What activities has Melanie done with her family?",
+    "answer": "Pottery, painting, camping, museum, swimming, hiking",
+    "evidence": [
+      "D8:4",
+      "D8:6",
+      "D9:1",
+      "D6:4",
+      "D1:18",
+      "D3:14"
+    ],
+    "category": 1,
+    "eval": {
+      "gold_sections": [
+        1,
+        3,
+        6,
+        8,
+        9
+      ],
+      "retrieved_sections": [
+        8
+      ],
+      "matched_sections": [
+        8
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 0.2
+    },
+    "retrieved": [
+      {
+        "session_id": "session_8",
+        "date_time": "1:51 pm on 15 July, 2023",
+        "score": 0.6739684343338013
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "In what ways is Caroline participating in the LGBTQ community?",
+    "answer": "Joining activist group, going to pride parades, participating in an art show, mentoring program",
+    "evidence": [
+      "D10:3",
+      "D5:1",
+      "D9:12",
+      "D9:2"
+    ],
+    "category": 1,
+    "eval": {
+      "gold_sections": [
+        5,
+        9,
+        10
+      ],
+      "retrieved_sections": [
+        3,
+        5,
+        7,
+        10,
+        12
+      ],
+      "matched_sections": [
+        5,
+        10
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 0.6666666666666666
+    },
+    "retrieved": [
+      {
+        "session_id": "session_3",
+        "date_time": "7:55 pm on 9 June, 2023",
+        "score": 0.720856249332428
+      },
+      {
+        "session_id": "session_5",
+        "date_time": "1:36 pm on 3 July, 2023",
+        "score": 0.6682935357093811
+      },
+      {
+        "session_id": "session_7",
+        "date_time": "4:33 pm on 12 July, 2023",
+        "score": 0.7269609570503235
+      },
+      {
+        "session_id": "session_12",
+        "date_time": "1:50 pm on 17 August, 2023",
+        "score": 0.68144690990448
+      },
+      {
+        "session_id": "session_10",
+        "date_time": "8:56 pm on 20 July, 2023",
+        "score": 0.6911389827728271
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "How many times has Melanie gone to the beach in 2023?",
+    "answer": 2,
+    "evidence": [
+      "D10:8",
+      "D6:16"
+    ],
+    "category": 1,
+    "eval": {
+      "gold_sections": [
+        6,
+        10
+      ],
+      "retrieved_sections": [
+        4,
+        10,
+        14,
+        16,
+        18
+      ],
+      "matched_sections": [
+        10
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 0.5
+    },
+    "retrieved": [
+      {
+        "session_id": "session_18",
+        "date_time": "6:55 pm on 20 October, 2023",
+        "score": 0.4730353355407715
+      },
+      {
+        "session_id": "session_10",
+        "date_time": "8:56 pm on 20 July, 2023",
+        "score": 0.458676278591156
+      },
+      {
+        "session_id": "session_16",
+        "date_time": "12:09 am on 13 September, 2023",
+        "score": 0.46106255054473877
+      },
+      {
+        "session_id": "session_14",
+        "date_time": "1:33 pm on 25 August, 2023",
+        "score": 0.4340991675853729
+      },
+      {
+        "session_id": "session_4",
+        "date_time": "10:37 am on 27 June, 2023",
+        "score": 0.4356645941734314
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "When did Caroline join a new activist group?",
+    "answer": "The Tuesday before 20 July 2023",
+    "evidence": [
+      "D10:3"
+    ],
+    "category": 2,
+    "eval": {
+      "gold_sections": [
+        10
+      ],
+      "retrieved_sections": [
+        10
+      ],
+      "matched_sections": [
+        10
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_10",
+        "date_time": "8:56 pm on 20 July, 2023",
+        "score": 0.5749622583389282
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "Would Melanie be more interested in going to a national park or a theme park?",
+    "answer": "National park; she likes the outdoors",
+    "evidence": [
+      "D10:12",
+      "D10:14"
+    ],
+    "category": 3,
+    "eval": {
+      "gold_sections": [
+        10
+      ],
+      "retrieved_sections": [
+        5,
+        14,
+        16
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_16",
+        "date_time": "12:09 am on 13 September, 2023",
+        "score": 0.5213660001754761
+      },
+      {
+        "session_id": "session_14",
+        "date_time": "1:33 pm on 25 August, 2023",
+        "score": 0.49430587887763977
+      },
+      {
+        "session_id": "session_5",
+        "date_time": "1:36 pm on 3 July, 2023",
+        "score": 0.5008631348609924
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What kind of art does Caroline make?",
+    "answer": "abstract art",
+    "evidence": [
+      "D11:12",
+      "D11:8",
+      "D9:14"
+    ],
+    "category": 1,
+    "eval": {
+      "gold_sections": [
+        9,
+        11
+      ],
+      "retrieved_sections": [
+        14,
+        17
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_17",
+        "date_time": "10:31 am on 13 October, 2023",
+        "score": 0.5703081488609314
+      },
+      {
+        "session_id": "session_14",
+        "date_time": "1:33 pm on 25 August, 2023",
+        "score": 0.5889451503753662
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "When is Melanie's daughter's birthday?",
+    "answer": "13 August",
+    "evidence": [
+      "D11:1"
+    ],
+    "category": 2,
+    "eval": {
+      "gold_sections": [
+        11
+      ],
+      "retrieved_sections": [
+        11
+      ],
+      "matched_sections": [
+        11
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_11",
+        "date_time": "2:24 pm on 14 August, 2023",
+        "score": 0.5500310659408569
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "When did Caroline attend a pride parade in August?",
+    "answer": "The Friday before 14 August 2023",
+    "evidence": [
+      "D11:4"
+    ],
+    "category": 2,
+    "eval": {
+      "gold_sections": [
+        11
+      ],
+      "retrieved_sections": [
+        5,
+        8,
+        11
+      ],
+      "matched_sections": [
+        11
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_5",
+        "date_time": "1:36 pm on 3 July, 2023",
+        "score": 0.5613604784011841
+      },
+      {
+        "session_id": "session_11",
+        "date_time": "2:24 pm on 14 August, 2023",
+        "score": 0.6172919869422913
+      },
+      {
+        "session_id": "session_8",
+        "date_time": "1:51 pm on 15 July, 2023",
+        "score": 0.502084493637085
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "Would Melanie be considered an ally to the transgender community?",
+    "answer": "Yes, she is supportive",
+    "evidence": [],
+    "category": 3,
+    "eval": {
+      "gold_sections": [],
+      "retrieved_sections": [
+        3,
+        7,
+        14
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": null
+    },
+    "retrieved": [
+      {
+        "session_id": "session_3",
+        "date_time": "7:55 pm on 9 June, 2023",
+        "score": 0.6747317910194397
+      },
+      {
+        "session_id": "session_14",
+        "date_time": "1:33 pm on 25 August, 2023",
+        "score": 0.6066639423370361
+      },
+      {
+        "session_id": "session_7",
+        "date_time": "4:33 pm on 12 July, 2023",
+        "score": 0.6071938276290894
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "Who supports Caroline when she has a negative experience?",
+    "answer": "Her mentors, family, and friends",
+    "evidence": [
+      "D12:1",
+      "D3:11"
+    ],
+    "category": 1,
+    "eval": {
+      "gold_sections": [
+        3,
+        12
+      ],
+      "retrieved_sections": [
+        12
+      ],
+      "matched_sections": [
+        12
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 0.5
+    },
+    "retrieved": [
+      {
+        "session_id": "session_12",
+        "date_time": "1:50 pm on 17 August, 2023",
+        "score": 0.551651120185852
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What types of pottery have Melanie and her kids made?",
+    "answer": "bowls, cup",
+    "evidence": [
+      "D12:14",
+      "D8:4",
+      "D5:6"
+    ],
+    "category": 1,
+    "eval": {
+      "gold_sections": [
+        5,
+        8,
+        12
+      ],
+      "retrieved_sections": [
+        8
+      ],
+      "matched_sections": [
+        8
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 0.3333333333333333
+    },
+    "retrieved": [
+      {
+        "session_id": "session_8",
+        "date_time": "1:51 pm on 15 July, 2023",
+        "score": 0.5733075141906738
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "When did Caroline and Melanie go to a pride fesetival together?",
+    "answer": 2022,
+    "evidence": [
+      "D12:15"
+    ],
+    "category": 2,
+    "eval": {
+      "gold_sections": [
+        12
+      ],
+      "retrieved_sections": [
+        5,
+        10,
+        11
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_10",
+        "date_time": "8:56 pm on 20 July, 2023",
+        "score": 0.6261357665061951
+      },
+      {
+        "session_id": "session_5",
+        "date_time": "1:36 pm on 3 July, 2023",
+        "score": 0.6227091550827026
+      },
+      {
+        "session_id": "session_11",
+        "date_time": "2:24 pm on 14 August, 2023",
+        "score": 0.6435427665710449
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What would Caroline's political leaning likely be?",
+    "answer": "Liberal",
+    "evidence": [
+      "D12:1"
+    ],
+    "category": 3,
+    "eval": {
+      "gold_sections": [
+        12
+      ],
+      "retrieved_sections": [
+        12
+      ],
+      "matched_sections": [
+        12
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_12",
+        "date_time": "1:50 pm on 17 August, 2023",
+        "score": 0.5176082849502563
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What has Melanie painted?",
+    "answer": "Horse, sunset, sunrise",
+    "evidence": [
+      "D13:8",
+      "D8:6",
+      "D1:12"
+    ],
+    "category": 1,
+    "eval": {
+      "gold_sections": [
+        1,
+        8,
+        13
+      ],
+      "retrieved_sections": [
+        1,
+        13,
+        17
+      ],
+      "matched_sections": [
+        1,
+        13
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 0.6666666666666666
+    },
+    "retrieved": [
+      {
+        "session_id": "session_17",
+        "date_time": "10:31 am on 13 October, 2023",
+        "score": 0.6135009527206421
+      },
+      {
+        "session_id": "session_1",
+        "date_time": "1:56 pm on 8 May, 2023",
+        "score": 0.612821102142334
+      },
+      {
+        "session_id": "session_13",
+        "date_time": "3:31 pm on 23 August, 2023",
+        "score": 0.5943756699562073
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What are Melanie's pets' names?",
+    "answer": "Oliver, Luna, Bailey",
+    "evidence": [
+      "D13:4",
+      "D7:18"
+    ],
+    "category": 1,
+    "eval": {
+      "gold_sections": [
+        7,
+        13
+      ],
+      "retrieved_sections": [
+        13
+      ],
+      "matched_sections": [
+        13
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 0.5
+    },
+    "retrieved": [
+      {
+        "session_id": "session_13",
+        "date_time": "3:31 pm on 23 August, 2023",
+        "score": 0.6013945937156677
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "When did Caroline apply to adoption agencies?",
+    "answer": "The week of 23 August 2023",
+    "evidence": [
+      "D13:1"
+    ],
+    "category": 2,
+    "eval": {
+      "gold_sections": [
+        13
+      ],
+      "retrieved_sections": [
+        2,
+        17,
+        19
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_19",
+        "date_time": "9:55 am on 22 October, 2023",
+        "score": 0.5931082963943481
+      },
+      {
+        "session_id": "session_2",
+        "date_time": "1:14 pm on 25 May, 2023",
+        "score": 0.6093074083328247
+      },
+      {
+        "session_id": "session_17",
+        "date_time": "10:31 am on 13 October, 2023",
+        "score": 0.5982497334480286
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "When did Caroline draw a self-portrait?",
+    "answer": "The week before 23 August 2023",
+    "evidence": [
+      "D13:11"
+    ],
+    "category": 2,
+    "eval": {
+      "gold_sections": [
+        13
+      ],
+      "retrieved_sections": [
+        13
+      ],
+      "matched_sections": [
+        13
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_13",
+        "date_time": "3:31 pm on 23 August, 2023",
+        "score": 0.5008789300918579
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What subject have Caroline and Melanie both painted?",
+    "answer": "Sunsets",
+    "evidence": [
+      "D14:5",
+      "D8:6"
+    ],
+    "category": 1,
+    "eval": {
+      "gold_sections": [
+        8,
+        14
+      ],
+      "retrieved_sections": [
+        1,
+        8,
+        17
+      ],
+      "matched_sections": [
+        8
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 0.5
+    },
+    "retrieved": [
+      {
+        "session_id": "session_17",
+        "date_time": "10:31 am on 13 October, 2023",
+        "score": 0.6737726926803589
+      },
+      {
+        "session_id": "session_8",
+        "date_time": "1:51 pm on 15 July, 2023",
+        "score": 0.6222047805786133
+      },
+      {
+        "session_id": "session_1",
+        "date_time": "1:56 pm on 8 May, 2023",
+        "score": 0.6715540885925293
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What symbols are important to Caroline?",
+    "answer": "Rainbow flag, transgender symbol",
+    "evidence": [
+      "D14:15",
+      "D4:1"
+    ],
+    "category": 1,
+    "eval": {
+      "gold_sections": [
+        4,
+        14
+      ],
+      "retrieved_sections": [
+        8,
+        11,
+        12,
+        16
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_12",
+        "date_time": "1:50 pm on 17 August, 2023",
+        "score": 0.5388534069061279
+      },
+      {
+        "session_id": "session_11",
+        "date_time": "2:24 pm on 14 August, 2023",
+        "score": 0.5273450016975403
+      },
+      {
+        "session_id": "session_16",
+        "date_time": "12:09 am on 13 September, 2023",
+        "score": 0.5928178429603577
+      },
+      {
+        "session_id": "session_8",
+        "date_time": "1:51 pm on 15 July, 2023",
+        "score": 0.6140924096107483
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "When did Caroline encounter people on a hike and have a negative experience?",
+    "answer": "The week before 25 August 2023",
+    "evidence": [
+      "D14:1"
+    ],
+    "category": 2,
+    "eval": {
+      "gold_sections": [
+        14
+      ],
+      "retrieved_sections": [
+        12
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_12",
+        "date_time": "1:50 pm on 17 August, 2023",
+        "score": 0.545141339302063
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "When did Melanie make a plate in pottery class?",
+    "answer": "24 August 2023",
+    "evidence": [
+      "D14:4"
+    ],
+    "category": 2,
+    "eval": {
+      "gold_sections": [
+        14
+      ],
+      "retrieved_sections": [
+        5,
+        14
+      ],
+      "matched_sections": [
+        14
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_5",
+        "date_time": "1:36 pm on 3 July, 2023",
+        "score": 0.505003809928894
+      },
+      {
+        "session_id": "session_14",
+        "date_time": "1:33 pm on 25 August, 2023",
+        "score": 0.43458786606788635
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "Would Caroline be considered religious?",
+    "answer": "Somewhat, but not extremely religious",
+    "evidence": [
+      "D14:19",
+      "D12:1"
+    ],
+    "category": 3,
+    "eval": {
+      "gold_sections": [
+        12,
+        14
+      ],
+      "retrieved_sections": [
+        12
+      ],
+      "matched_sections": [
+        12
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 0.5
+    },
+    "retrieved": [
+      {
+        "session_id": "session_12",
+        "date_time": "1:50 pm on 17 August, 2023",
+        "score": 0.4958886504173279
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What instruments does Melanie play?",
+    "answer": "clarinet and violin",
+    "evidence": [
+      "D15:26",
+      "D2:5"
+    ],
+    "category": 1,
+    "eval": {
+      "gold_sections": [
+        2,
+        15
+      ],
+      "retrieved_sections": [
+        5
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_5",
+        "date_time": "1:36 pm on 3 July, 2023",
+        "score": 0.5580993890762329
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What musical artists/bands has Melanie seen?",
+    "answer": "Summer Sounds, Matt Patterson",
+    "evidence": [
+      "D15:16",
+      "D11:3"
+    ],
+    "category": 1,
+    "eval": {
+      "gold_sections": [
+        11,
+        15
+      ],
+      "retrieved_sections": [
+        11,
+        15
+      ],
+      "matched_sections": [
+        11,
+        15
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_15",
+        "date_time": "3:19 pm on 28 August, 2023",
+        "score": 0.6017341613769531
+      },
+      {
+        "session_id": "session_11",
+        "date_time": "2:24 pm on 14 August, 2023",
+        "score": 0.5795807838439941
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "When did Melanie go to the park?",
+    "answer": "27 August 2023",
+    "evidence": [
+      "D15:2"
+    ],
+    "category": 2,
+    "eval": {
+      "gold_sections": [
+        15
+      ],
+      "retrieved_sections": [
+        10,
+        16,
+        18
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_18",
+        "date_time": "6:55 pm on 20 October, 2023",
+        "score": 0.5721163749694824
+      },
+      {
+        "session_id": "session_10",
+        "date_time": "8:56 pm on 20 July, 2023",
+        "score": 0.5446605086326599
+      },
+      {
+        "session_id": "session_16",
+        "date_time": "12:09 am on 13 September, 2023",
+        "score": 0.5551504492759705
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "When is Caroline's youth center putting on a talent show?",
+    "answer": "September 2023",
+    "evidence": [
+      "D15:11"
+    ],
+    "category": 2,
+    "eval": {
+      "gold_sections": [
+        15
+      ],
+      "retrieved_sections": [
+        15
+      ],
+      "matched_sections": [
+        15
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_15",
+        "date_time": "3:19 pm on 28 August, 2023",
+        "score": 0.5071735382080078
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "Would Melanie likely enjoy the song \"The Four Seasons\" by Vivaldi?",
+    "answer": "Yes; it's classical music",
+    "evidence": [
+      "D15:28"
+    ],
+    "category": 3,
+    "eval": {
+      "gold_sections": [
+        15
+      ],
+      "retrieved_sections": [
+        4,
+        10,
+        12,
+        15,
+        16
+      ],
+      "matched_sections": [
+        15
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_10",
+        "date_time": "8:56 pm on 20 July, 2023",
+        "score": 0.4262467622756958
+      },
+      {
+        "session_id": "session_12",
+        "date_time": "1:50 pm on 17 August, 2023",
+        "score": 0.4357282221317291
+      },
+      {
+        "session_id": "session_15",
+        "date_time": "3:19 pm on 28 August, 2023",
+        "score": 0.45713695883750916
+      },
+      {
+        "session_id": "session_16",
+        "date_time": "12:09 am on 13 September, 2023",
+        "score": 0.44544827938079834
+      },
+      {
+        "session_id": "session_4",
+        "date_time": "10:37 am on 27 June, 2023",
+        "score": 0.42209744453430176
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What are some changes Caroline has faced during her transition journey?",
+    "answer": "Changes to her body, losing unsupportive friends",
+    "evidence": [
+      "D16:15",
+      "D11:14"
+    ],
+    "category": 1,
+    "eval": {
+      "gold_sections": [
+        11,
+        16
+      ],
+      "retrieved_sections": [
+        3
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_3",
+        "date_time": "7:55 pm on 9 June, 2023",
+        "score": 0.6082202196121216
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What does Melanie do with her family on hikes?",
+    "answer": "Roast marshmallows, tell stories",
+    "evidence": [
+      "D16:4",
+      "D10:12"
+    ],
+    "category": 1,
+    "eval": {
+      "gold_sections": [
+        10,
+        16
+      ],
+      "retrieved_sections": [
+        12,
+        18
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_12",
+        "date_time": "1:50 pm on 17 August, 2023",
+        "score": 0.5415488481521606
+      },
+      {
+        "session_id": "session_18",
+        "date_time": "6:55 pm on 20 October, 2023",
+        "score": 0.6529122591018677
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "When did Caroline go biking with friends?",
+    "answer": "The weekend before 13 September 2023",
+    "evidence": [
+      "D16:1"
+    ],
+    "category": 2,
+    "eval": {
+      "gold_sections": [
+        16
+      ],
+      "retrieved_sections": [
+        16
+      ],
+      "matched_sections": [
+        16
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_16",
+        "date_time": "12:09 am on 13 September, 2023",
+        "score": 0.5693883895874023
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "How long has Melanie been practicing art?",
+    "answer": "Since 2016",
+    "evidence": [
+      "D16:8"
+    ],
+    "category": 2,
+    "eval": {
+      "gold_sections": [
+        16
+      ],
+      "retrieved_sections": [
+        1,
+        14,
+        16,
+        17
+      ],
+      "matched_sections": [
+        16
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_1",
+        "date_time": "1:56 pm on 8 May, 2023",
+        "score": 0.5739657878875732
+      },
+      {
+        "session_id": "session_16",
+        "date_time": "12:09 am on 13 September, 2023",
+        "score": 0.5240508317947388
+      },
+      {
+        "session_id": "session_14",
+        "date_time": "1:33 pm on 25 August, 2023",
+        "score": 0.5749504566192627
+      },
+      {
+        "session_id": "session_17",
+        "date_time": "10:31 am on 13 October, 2023",
+        "score": 0.5646625757217407
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What personality traits might Melanie say Caroline has?",
+    "answer": "Thoughtful, authentic, driven",
+    "evidence": [
+      "D16:18",
+      "D13:16",
+      "D7:4"
+    ],
+    "category": 3,
+    "eval": {
+      "gold_sections": [
+        7,
+        13,
+        16
+      ],
+      "retrieved_sections": [
+        1,
+        4,
+        5,
+        7,
+        16
+      ],
+      "matched_sections": [
+        7,
+        16
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 0.6666666666666666
+    },
+    "retrieved": [
+      {
+        "session_id": "session_1",
+        "date_time": "1:56 pm on 8 May, 2023",
+        "score": 0.5998759269714355
+      },
+      {
+        "session_id": "session_16",
+        "date_time": "12:09 am on 13 September, 2023",
+        "score": 0.6264839172363281
+      },
+      {
+        "session_id": "session_7",
+        "date_time": "4:33 pm on 12 July, 2023",
+        "score": 0.6001725196838379
+      },
+      {
+        "session_id": "session_5",
+        "date_time": "1:36 pm on 3 July, 2023",
+        "score": 0.5994884371757507
+      },
+      {
+        "session_id": "session_4",
+        "date_time": "10:37 am on 27 June, 2023",
+        "score": 0.5973398685455322
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What transgender-specific events has Caroline attended?",
+    "answer": "Poetry reading, conference",
+    "evidence": [
+      "D17:19",
+      "D15:13"
+    ],
+    "category": 1,
+    "eval": {
+      "gold_sections": [
+        15,
+        17
+      ],
+      "retrieved_sections": [
+        3,
+        5
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_3",
+        "date_time": "7:55 pm on 9 June, 2023",
+        "score": 0.7186379432678223
+      },
+      {
+        "session_id": "session_5",
+        "date_time": "1:36 pm on 3 July, 2023",
+        "score": 0.6695259213447571
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What book did Melanie read from Caroline's suggestion?",
+    "answer": "\"Becoming Nicole\"",
+    "evidence": [
+      "D7:11",
+      "D17:10"
+    ],
+    "category": 1,
+    "eval": {
+      "gold_sections": [
+        7,
+        17
+      ],
+      "retrieved_sections": [
+        17
+      ],
+      "matched_sections": [
+        17
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 0.5
+    },
+    "retrieved": [
+      {
+        "session_id": "session_17",
+        "date_time": "10:31 am on 13 October, 2023",
+        "score": 0.6347140669822693
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "When did Melanie's friend adopt a child?",
+    "answer": 2022,
+    "evidence": [
+      "D17:3"
+    ],
+    "category": 2,
+    "eval": {
+      "gold_sections": [
+        17
+      ],
+      "retrieved_sections": [
+        13
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_13",
+        "date_time": "3:31 pm on 23 August, 2023",
+        "score": 0.5948607921600342
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "When did Melanie get hurt?",
+    "answer": "September 2023",
+    "evidence": [
+      "D17:8"
+    ],
+    "category": 2,
+    "eval": {
+      "gold_sections": [
+        17
+      ],
+      "retrieved_sections": [
+        18
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_18",
+        "date_time": "6:55 pm on 20 October, 2023",
+        "score": 0.5140836834907532
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "When did Melanie's family go on a roadtrip?",
+    "answer": "The weekend before 20 October 2023",
+    "evidence": [
+      "D18:1"
+    ],
+    "category": 2,
+    "eval": {
+      "gold_sections": [
+        18
+      ],
+      "retrieved_sections": [
+        18
+      ],
+      "matched_sections": [
+        18
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_18",
+        "date_time": "6:55 pm on 20 October, 2023",
+        "score": 0.6983574032783508
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "How many children does Melanie have?",
+    "answer": 3,
+    "evidence": [
+      "D18:1",
+      "D18:7"
+    ],
+    "category": 1,
+    "eval": {
+      "gold_sections": [
+        18
+      ],
+      "retrieved_sections": [
+        2,
+        6,
+        8
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_2",
+        "date_time": "1:14 pm on 25 May, 2023",
+        "score": 0.5673264265060425
+      },
+      {
+        "session_id": "session_6",
+        "date_time": "8:18 pm on 6 July, 2023",
+        "score": 0.5345067381858826
+      },
+      {
+        "session_id": "session_8",
+        "date_time": "1:51 pm on 15 July, 2023",
+        "score": 0.5379289388656616
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "When did Melanie go on a hike after the roadtrip?",
+    "answer": "19 October 2023",
+    "evidence": [
+      "D18:17"
+    ],
+    "category": 1,
+    "eval": {
+      "gold_sections": [
+        18
+      ],
+      "retrieved_sections": [
+        18
+      ],
+      "matched_sections": [
+        18
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_18",
+        "date_time": "6:55 pm on 20 October, 2023",
+        "score": 0.6199924945831299
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "Would Melanie go on another roadtrip soon?",
+    "answer": "Likely no; since this one went badly",
+    "evidence": [
+      "D18:3",
+      "D18:1"
+    ],
+    "category": 3,
+    "eval": {
+      "gold_sections": [
+        18
+      ],
+      "retrieved_sections": [
+        18
+      ],
+      "matched_sections": [
+        18
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_18",
+        "date_time": "6:55 pm on 20 October, 2023",
+        "score": 0.5906517505645752
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What items has Melanie bought?",
+    "answer": "Figurines, shoes",
+    "evidence": [
+      "D19:2",
+      "D7:18"
+    ],
+    "category": 1,
+    "eval": {
+      "gold_sections": [
+        7,
+        19
+      ],
+      "retrieved_sections": [
+        4,
+        5,
+        8,
+        13,
+        14
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_5",
+        "date_time": "1:36 pm on 3 July, 2023",
+        "score": 0.5861091613769531
+      },
+      {
+        "session_id": "session_8",
+        "date_time": "1:51 pm on 15 July, 2023",
+        "score": 0.6082443594932556
+      },
+      {
+        "session_id": "session_4",
+        "date_time": "10:37 am on 27 June, 2023",
+        "score": 0.6104382872581482
+      },
+      {
+        "session_id": "session_14",
+        "date_time": "1:33 pm on 25 August, 2023",
+        "score": 0.5845162272453308
+      },
+      {
+        "session_id": "session_13",
+        "date_time": "3:31 pm on 23 August, 2023",
+        "score": 0.5456802845001221
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "When did Caroline pass the adoption interview?",
+    "answer": "The Friday before 22 October 2023",
+    "evidence": [
+      "D19:1"
+    ],
+    "category": 2,
+    "eval": {
+      "gold_sections": [
+        19
+      ],
+      "retrieved_sections": [
+        19
+      ],
+      "matched_sections": [
+        19
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_19",
+        "date_time": "9:55 am on 22 October, 2023",
+        "score": 0.6031965017318726
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "When did Melanie buy the figurines?",
+    "answer": "21 October 2023",
+    "evidence": [
+      "D19:2"
+    ],
+    "category": 2,
+    "eval": {
+      "gold_sections": [
+        19
+      ],
+      "retrieved_sections": [
+        4,
+        6,
+        8,
+        14,
+        17
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_14",
+        "date_time": "1:33 pm on 25 August, 2023",
+        "score": 0.4634944200515747
+      },
+      {
+        "session_id": "session_17",
+        "date_time": "10:31 am on 13 October, 2023",
+        "score": 0.46979379653930664
+      },
+      {
+        "session_id": "session_6",
+        "date_time": "8:18 pm on 6 July, 2023",
+        "score": 0.4413285255432129
+      },
+      {
+        "session_id": "session_8",
+        "date_time": "1:51 pm on 15 July, 2023",
+        "score": 0.4567453861236572
+      },
+      {
+        "session_id": "session_4",
+        "date_time": "10:37 am on 27 June, 2023",
+        "score": 0.4437820315361023
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "Would Caroline want to move back to her home country soon?",
+    "answer": "No; she's in the process of adopting children.",
+    "evidence": [
+      "D19:1",
+      "D19:3"
+    ],
+    "category": 3,
+    "eval": {
+      "gold_sections": [
+        19
+      ],
+      "retrieved_sections": [
+        13
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_13",
+        "date_time": "3:31 pm on 23 August, 2023",
+        "score": 0.4565353989601135
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What did the charity race raise awareness for?",
+    "answer": "mental health",
+    "evidence": [
+      "D2:2"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        2
+      ],
+      "retrieved_sections": [
+        2
+      ],
+      "matched_sections": [
+        2
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_2",
+        "date_time": "1:14 pm on 25 May, 2023",
+        "score": 0.42395126819610596
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What did Melanie realize after the charity race?",
+    "answer": "self-care is important",
+    "evidence": [
+      "D2:3"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        2
+      ],
+      "retrieved_sections": [
+        2
+      ],
+      "matched_sections": [
+        2
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_2",
+        "date_time": "1:14 pm on 25 May, 2023",
+        "score": 0.5711405277252197
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "How does Melanie prioritize self-care?",
+    "answer": "by carving out some me-time each day for activities like running, reading, or playing the violin",
+    "evidence": [
+      "D2:5"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        2
+      ],
+      "retrieved_sections": [
+        2,
+        7
+      ],
+      "matched_sections": [
+        2
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_2",
+        "date_time": "1:14 pm on 25 May, 2023",
+        "score": 0.5648801326751709
+      },
+      {
+        "session_id": "session_7",
+        "date_time": "4:33 pm on 12 July, 2023",
+        "score": 0.5535324811935425
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What are Caroline's plans for the summer?",
+    "answer": "researching adoption agencies",
+    "evidence": [
+      "D2:8"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        2
+      ],
+      "retrieved_sections": [
+        10,
+        14
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_14",
+        "date_time": "1:33 pm on 25 August, 2023",
+        "score": 0.5816839933395386
+      },
+      {
+        "session_id": "session_10",
+        "date_time": "8:56 pm on 20 July, 2023",
+        "score": 0.5536098480224609
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What type of individuals does the adoption agency Caroline is considering support?",
+    "answer": "LGBTQ+ individuals",
+    "evidence": [
+      "D2:12"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        2
+      ],
+      "retrieved_sections": [
+        19
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_19",
+        "date_time": "9:55 am on 22 October, 2023",
+        "score": 0.639241635799408
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "Why did Caroline choose the adoption agency?",
+    "answer": "because of their inclusivity and support for LGBTQ+ individuals",
+    "evidence": [
+      "D2:12"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        2
+      ],
+      "retrieved_sections": [
+        2,
+        17,
+        19
+      ],
+      "matched_sections": [
+        2
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_19",
+        "date_time": "9:55 am on 22 October, 2023",
+        "score": 0.6389548182487488
+      },
+      {
+        "session_id": "session_17",
+        "date_time": "10:31 am on 13 October, 2023",
+        "score": 0.6181536912918091
+      },
+      {
+        "session_id": "session_2",
+        "date_time": "1:14 pm on 25 May, 2023",
+        "score": 0.6146608591079712
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What is Caroline excited about in the adoption process?",
+    "answer": "creating a family for kids who need one",
+    "evidence": [
+      "D2:14"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        2
+      ],
+      "retrieved_sections": [
+        19
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_19",
+        "date_time": "9:55 am on 22 October, 2023",
+        "score": 0.6929279565811157
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What does Melanie think about Caroline's decision to adopt?",
+    "answer": "she thinks Caroline is doing something amazing and will be an awesome mom",
+    "evidence": [
+      "D2:15"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        2
+      ],
+      "retrieved_sections": [
+        13,
+        17
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_17",
+        "date_time": "10:31 am on 13 October, 2023",
+        "score": 0.7237462997436523
+      },
+      {
+        "session_id": "session_13",
+        "date_time": "3:31 pm on 23 August, 2023",
+        "score": 0.6796269416809082
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "How long have Mel and her husband been married?",
+    "answer": "Mel and her husband have been married for 5 years.",
+    "evidence": [
+      "D3:16"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        3
+      ],
+      "retrieved_sections": [
+        2,
+        4,
+        6,
+        8,
+        18
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_18",
+        "date_time": "6:55 pm on 20 October, 2023",
+        "score": 0.43303534388542175
+      },
+      {
+        "session_id": "session_2",
+        "date_time": "1:14 pm on 25 May, 2023",
+        "score": 0.42013421654701233
+      },
+      {
+        "session_id": "session_4",
+        "date_time": "10:37 am on 27 June, 2023",
+        "score": 0.41262590885162354
+      },
+      {
+        "session_id": "session_6",
+        "date_time": "8:18 pm on 6 July, 2023",
+        "score": 0.46404892206192017
+      },
+      {
+        "session_id": "session_8",
+        "date_time": "1:51 pm on 15 July, 2023",
+        "score": 0.4536781907081604
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What does Caroline's necklace symbolize?",
+    "answer": "love, faith, and strength",
+    "evidence": [
+      "D4:3"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        4
+      ],
+      "retrieved_sections": [
+        4
+      ],
+      "matched_sections": [
+        4
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_4",
+        "date_time": "10:37 am on 27 June, 2023",
+        "score": 0.5230870842933655
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What country is Caroline's grandma from?",
+    "answer": "Sweden",
+    "evidence": [
+      "D4:3"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        4
+      ],
+      "retrieved_sections": [
+        4
+      ],
+      "matched_sections": [
+        4
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_4",
+        "date_time": "10:37 am on 27 June, 2023",
+        "score": 0.5562840104103088
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What was grandma's gift to Caroline?",
+    "answer": "necklace",
+    "evidence": [
+      "D4:3"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        4
+      ],
+      "retrieved_sections": [
+        4
+      ],
+      "matched_sections": [
+        4
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_4",
+        "date_time": "10:37 am on 27 June, 2023",
+        "score": 0.5564683675765991
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What is Melanie's hand-painted bowl a reminder of?",
+    "answer": "art and self-expression",
+    "evidence": [
+      "D4:5"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        4
+      ],
+      "retrieved_sections": [
+        1,
+        17
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_1",
+        "date_time": "1:56 pm on 8 May, 2023",
+        "score": 0.4824925661087036
+      },
+      {
+        "session_id": "session_17",
+        "date_time": "10:31 am on 13 October, 2023",
+        "score": 0.5299869775772095
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What did Melanie and her family do while camping?",
+    "answer": "explored nature, roasted marshmallows, and went on a hike",
+    "evidence": [
+      "D4:8"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        4
+      ],
+      "retrieved_sections": [
+        10,
+        18
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_18",
+        "date_time": "6:55 pm on 20 October, 2023",
+        "score": 0.6753054857254028
+      },
+      {
+        "session_id": "session_10",
+        "date_time": "8:56 pm on 20 July, 2023",
+        "score": 0.6185848712921143
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What kind of counseling and mental health services is Caroline interested in pursuing?",
+    "answer": "working with trans people, helping them accept themselves and supporting their mental health",
+    "evidence": [
+      "D4:13"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        4
+      ],
+      "retrieved_sections": [
+        1,
+        7
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_7",
+        "date_time": "4:33 pm on 12 July, 2023",
+        "score": 0.6611789464950562
+      },
+      {
+        "session_id": "session_1",
+        "date_time": "1:56 pm on 8 May, 2023",
+        "score": 0.6252485513687134
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What workshop did Caroline attend recently?",
+    "answer": "LGBTQ+ counseling workshop",
+    "evidence": [
+      "D4:13"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        4
+      ],
+      "retrieved_sections": [
+        8
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_8",
+        "date_time": "1:51 pm on 15 July, 2023",
+        "score": 0.5713579654693604
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What was discussed in the LGBTQ+ counseling workshop?",
+    "answer": "therapeutic methods and how to best work with trans people",
+    "evidence": [
+      "D4:13"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        4
+      ],
+      "retrieved_sections": [
+        5,
+        7
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_7",
+        "date_time": "4:33 pm on 12 July, 2023",
+        "score": 0.6343364715576172
+      },
+      {
+        "session_id": "session_5",
+        "date_time": "1:36 pm on 3 July, 2023",
+        "score": 0.5666671395301819
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What motivated Caroline to pursue counseling?",
+    "answer": "her own journey and the support she received, and how counseling improved her life",
+    "evidence": [
+      "D4:15"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        4
+      ],
+      "retrieved_sections": [
+        5
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_5",
+        "date_time": "1:36 pm on 3 July, 2023",
+        "score": 0.5645973682403564
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What kind of place does Caroline want to create for people?",
+    "answer": "a safe and inviting place for people to grow",
+    "evidence": [
+      "D4:15"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        4
+      ],
+      "retrieved_sections": [
+        1,
+        4,
+        7,
+        14,
+        16
+      ],
+      "matched_sections": [
+        4
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_4",
+        "date_time": "10:37 am on 27 June, 2023",
+        "score": 0.5510543584823608
+      },
+      {
+        "session_id": "session_16",
+        "date_time": "12:09 am on 13 September, 2023",
+        "score": 0.6066893339157104
+      },
+      {
+        "session_id": "session_7",
+        "date_time": "4:33 pm on 12 July, 2023",
+        "score": 0.5683367252349854
+      },
+      {
+        "session_id": "session_14",
+        "date_time": "1:33 pm on 25 August, 2023",
+        "score": 0.5746702551841736
+      },
+      {
+        "session_id": "session_1",
+        "date_time": "1:56 pm on 8 May, 2023",
+        "score": 0.5384067296981812
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "Did Melanie make the black and white bowl in the photo?",
+    "answer": "Yes",
+    "evidence": [
+      "D5:8"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        5
+      ],
+      "retrieved_sections": [
+        5,
+        8,
+        10,
+        14,
+        17
+      ],
+      "matched_sections": [
+        5
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_10",
+        "date_time": "8:56 pm on 20 July, 2023",
+        "score": 0.39983445405960083
+      },
+      {
+        "session_id": "session_14",
+        "date_time": "1:33 pm on 25 August, 2023",
+        "score": 0.41791611909866333
+      },
+      {
+        "session_id": "session_5",
+        "date_time": "1:36 pm on 3 July, 2023",
+        "score": 0.43288034200668335
+      },
+      {
+        "session_id": "session_17",
+        "date_time": "10:31 am on 13 October, 2023",
+        "score": 0.4159935712814331
+      },
+      {
+        "session_id": "session_8",
+        "date_time": "1:51 pm on 15 July, 2023",
+        "score": 0.39322349429130554
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What kind of books does Caroline have in her library?",
+    "answer": "kids' books - classics, stories from different cultures, educational books",
+    "evidence": [
+      "D6:9"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        6
+      ],
+      "retrieved_sections": [
+        6
+      ],
+      "matched_sections": [
+        6
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_6",
+        "date_time": "8:18 pm on 6 July, 2023",
+        "score": 0.5097467303276062
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What was Melanie's favorite book from her childhood?",
+    "answer": "\"Charlotte's Web\"",
+    "evidence": [
+      "D6:10"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        6
+      ],
+      "retrieved_sections": [
+        6
+      ],
+      "matched_sections": [
+        6
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_6",
+        "date_time": "8:18 pm on 6 July, 2023",
+        "score": 0.5959067344665527
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What book did Caroline recommend to Melanie?",
+    "answer": "\"Becoming Nicole\"",
+    "evidence": [
+      "D7:11"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        7
+      ],
+      "retrieved_sections": [
+        6,
+        17
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_17",
+        "date_time": "10:31 am on 13 October, 2023",
+        "score": 0.6295021772384644
+      },
+      {
+        "session_id": "session_6",
+        "date_time": "8:18 pm on 6 July, 2023",
+        "score": 0.6644912958145142
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What did Caroline take away from the book \"Becoming Nicole\"?",
+    "answer": "Lessons on self-acceptance and finding support",
+    "evidence": [
+      "D7:13"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        7
+      ],
+      "retrieved_sections": [
+        4,
+        6,
+        14,
+        17,
+        19
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_6",
+        "date_time": "8:18 pm on 6 July, 2023",
+        "score": 0.5552618503570557
+      },
+      {
+        "session_id": "session_17",
+        "date_time": "10:31 am on 13 October, 2023",
+        "score": 0.5382150411605835
+      },
+      {
+        "session_id": "session_4",
+        "date_time": "10:37 am on 27 June, 2023",
+        "score": 0.5380368232727051
+      },
+      {
+        "session_id": "session_19",
+        "date_time": "9:55 am on 22 October, 2023",
+        "score": 0.5199316143989563
+      },
+      {
+        "session_id": "session_14",
+        "date_time": "1:33 pm on 25 August, 2023",
+        "score": 0.5056912899017334
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What are the new shoes that Melanie got used for?",
+    "answer": "Running",
+    "evidence": [
+      "D7:19"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        7
+      ],
+      "retrieved_sections": [
+        1,
+        4,
+        5,
+        14,
+        16
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_4",
+        "date_time": "10:37 am on 27 June, 2023",
+        "score": 0.5031603574752808
+      },
+      {
+        "session_id": "session_5",
+        "date_time": "1:36 pm on 3 July, 2023",
+        "score": 0.5352411270141602
+      },
+      {
+        "session_id": "session_16",
+        "date_time": "12:09 am on 13 September, 2023",
+        "score": 0.518523633480072
+      },
+      {
+        "session_id": "session_14",
+        "date_time": "1:33 pm on 25 August, 2023",
+        "score": 0.5133743286132812
+      },
+      {
+        "session_id": "session_1",
+        "date_time": "1:56 pm on 8 May, 2023",
+        "score": 0.48187899589538574
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What is Melanie's reason for getting into running?",
+    "answer": "To de-stress and clear her mind",
+    "evidence": [
+      "D7:21"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        7
+      ],
+      "retrieved_sections": [
+        5,
+        6,
+        18
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_18",
+        "date_time": "6:55 pm on 20 October, 2023",
+        "score": 0.5162264108657837
+      },
+      {
+        "session_id": "session_5",
+        "date_time": "1:36 pm on 3 July, 2023",
+        "score": 0.5451644062995911
+      },
+      {
+        "session_id": "session_6",
+        "date_time": "8:18 pm on 6 July, 2023",
+        "score": 0.5390398502349854
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What does Melanie say running has been great for?",
+    "answer": "Her mental health",
+    "evidence": [
+      "D7:24"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        7
+      ],
+      "retrieved_sections": [
+        1,
+        5,
+        7,
+        12,
+        16
+      ],
+      "matched_sections": [
+        7
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_7",
+        "date_time": "4:33 pm on 12 July, 2023",
+        "score": 0.5165269374847412
+      },
+      {
+        "session_id": "session_12",
+        "date_time": "1:50 pm on 17 August, 2023",
+        "score": 0.5009403228759766
+      },
+      {
+        "session_id": "session_16",
+        "date_time": "12:09 am on 13 September, 2023",
+        "score": 0.5393573045730591
+      },
+      {
+        "session_id": "session_1",
+        "date_time": "1:56 pm on 8 May, 2023",
+        "score": 0.4768739640712738
+      },
+      {
+        "session_id": "session_5",
+        "date_time": "1:36 pm on 3 July, 2023",
+        "score": 0.4961474537849426
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What did Mel and her kids make during the pottery workshop?",
+    "answer": "pots",
+    "evidence": [
+      "D8:2"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        8
+      ],
+      "retrieved_sections": [
+        8
+      ],
+      "matched_sections": [
+        8
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_8",
+        "date_time": "1:51 pm on 15 July, 2023",
+        "score": 0.5741815567016602
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What kind of pot did Mel and her kids make with clay?",
+    "answer": "a cup with a dog face on it",
+    "evidence": [
+      "D8:4"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        8
+      ],
+      "retrieved_sections": [
+        5,
+        8
+      ],
+      "matched_sections": [
+        8
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_8",
+        "date_time": "1:51 pm on 15 July, 2023",
+        "score": 0.48596417903900146
+      },
+      {
+        "session_id": "session_5",
+        "date_time": "1:36 pm on 3 July, 2023",
+        "score": 0.4630127549171448
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What creative project do Mel and her kids do together besides pottery?",
+    "answer": "painting",
+    "evidence": [
+      "D8:5"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        8
+      ],
+      "retrieved_sections": [
+        8
+      ],
+      "matched_sections": [
+        8
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_8",
+        "date_time": "1:51 pm on 15 July, 2023",
+        "score": 0.6106292605400085
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What did Mel and her kids paint in their latest project in July 2023?",
+    "answer": "a sunset with a palm tree",
+    "evidence": [
+      "D8:6"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        8
+      ],
+      "retrieved_sections": [
+        8
+      ],
+      "matched_sections": [
+        8
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_8",
+        "date_time": "1:51 pm on 15 July, 2023",
+        "score": 0.5567216873168945
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What did Caroline see at the council meeting for adoption?",
+    "answer": "many people wanting to create loving homes for children in need",
+    "evidence": [
+      "D8:9"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        8
+      ],
+      "retrieved_sections": [
+        8
+      ],
+      "matched_sections": [
+        8
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_8",
+        "date_time": "1:51 pm on 15 July, 2023",
+        "score": 0.5622115731239319
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What do sunflowers represent according to Caroline?",
+    "answer": "warmth and happiness",
+    "evidence": [
+      "D8:11"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        8
+      ],
+      "retrieved_sections": [
+        5,
+        12,
+        14,
+        16,
+        17
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_12",
+        "date_time": "1:50 pm on 17 August, 2023",
+        "score": 0.5043275356292725
+      },
+      {
+        "session_id": "session_16",
+        "date_time": "12:09 am on 13 September, 2023",
+        "score": 0.5104306936264038
+      },
+      {
+        "session_id": "session_5",
+        "date_time": "1:36 pm on 3 July, 2023",
+        "score": 0.4643126130104065
+      },
+      {
+        "session_id": "session_14",
+        "date_time": "1:33 pm on 25 August, 2023",
+        "score": 0.472428560256958
+      },
+      {
+        "session_id": "session_17",
+        "date_time": "10:31 am on 13 October, 2023",
+        "score": 0.4620511531829834
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "Why are flowers important to Melanie?",
+    "answer": "They remind her to appreciate the small moments and were a part of her wedding decor",
+    "evidence": [
+      "D8:12"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        8
+      ],
+      "retrieved_sections": [
+        7,
+        8,
+        11,
+        12,
+        16
+      ],
+      "matched_sections": [
+        8
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_12",
+        "date_time": "1:50 pm on 17 August, 2023",
+        "score": 0.5094388127326965
+      },
+      {
+        "session_id": "session_11",
+        "date_time": "2:24 pm on 14 August, 2023",
+        "score": 0.4937591850757599
+      },
+      {
+        "session_id": "session_16",
+        "date_time": "12:09 am on 13 September, 2023",
+        "score": 0.5638459920883179
+      },
+      {
+        "session_id": "session_8",
+        "date_time": "1:51 pm on 15 July, 2023",
+        "score": 0.5848768949508667
+      },
+      {
+        "session_id": "session_7",
+        "date_time": "4:33 pm on 12 July, 2023",
+        "score": 0.5053929090499878
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What inspired Caroline's painting for the art show?",
+    "answer": "visiting an LGBTQ center and wanting to capture unity and strength",
+    "evidence": [
+      "D9:16"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        9
+      ],
+      "retrieved_sections": [
+        1,
+        9,
+        13,
+        14,
+        17
+      ],
+      "matched_sections": [
+        9
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_14",
+        "date_time": "1:33 pm on 25 August, 2023",
+        "score": 0.5698302984237671
+      },
+      {
+        "session_id": "session_9",
+        "date_time": "2:31 pm on 17 July, 2023",
+        "score": 0.5550007224082947
+      },
+      {
+        "session_id": "session_17",
+        "date_time": "10:31 am on 13 October, 2023",
+        "score": 0.5747016668319702
+      },
+      {
+        "session_id": "session_13",
+        "date_time": "3:31 pm on 23 August, 2023",
+        "score": 0.5393195152282715
+      },
+      {
+        "session_id": "session_1",
+        "date_time": "1:56 pm on 8 May, 2023",
+        "score": 0.5238960385322571
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "How often does Melanie go to the beach with her kids?",
+    "answer": "once or twice a year",
+    "evidence": [
+      "D10:10"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        10
+      ],
+      "retrieved_sections": [
+        6,
+        8,
+        18
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_6",
+        "date_time": "8:18 pm on 6 July, 2023",
+        "score": 0.4883739948272705
+      },
+      {
+        "session_id": "session_18",
+        "date_time": "6:55 pm on 20 October, 2023",
+        "score": 0.5692085027694702
+      },
+      {
+        "session_id": "session_8",
+        "date_time": "1:51 pm on 15 July, 2023",
+        "score": 0.4896842837333679
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What did Melanie and her family see during their camping trip last year?",
+    "answer": "Perseid meteor shower",
+    "evidence": [
+      "D10:14"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        10
+      ],
+      "retrieved_sections": [
+        10,
+        18
+      ],
+      "matched_sections": [
+        10
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_18",
+        "date_time": "6:55 pm on 20 October, 2023",
+        "score": 0.6632442474365234
+      },
+      {
+        "session_id": "session_10",
+        "date_time": "8:56 pm on 20 July, 2023",
+        "score": 0.603344202041626
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "How did Melanie feel while watching the meteor shower?",
+    "answer": "in awe of the universe",
+    "evidence": [
+      "D10:18"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        10
+      ],
+      "retrieved_sections": [
+        10
+      ],
+      "matched_sections": [
+        10
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_10",
+        "date_time": "8:56 pm on 20 July, 2023",
+        "score": 0.5525217056274414
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "Whose birthday did Melanie celebrate recently?",
+    "answer": "Melanie's daughter",
+    "evidence": [
+      "D11:1"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        11
+      ],
+      "retrieved_sections": [
+        11
+      ],
+      "matched_sections": [
+        11
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_11",
+        "date_time": "2:24 pm on 14 August, 2023",
+        "score": 0.5973567962646484
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "Who performed at the concert at Melanie's daughter's birthday?",
+    "answer": "Matt Patterson",
+    "evidence": [
+      "D11:3"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        11
+      ],
+      "retrieved_sections": [
+        11
+      ],
+      "matched_sections": [
+        11
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_11",
+        "date_time": "2:24 pm on 14 August, 2023",
+        "score": 0.5898386240005493
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "Why did Melanie choose to use colors and patterns in her pottery project?",
+    "answer": "She wanted to catch the eye and make people smile.",
+    "evidence": [
+      "D12:6"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        12
+      ],
+      "retrieved_sections": [
+        5,
+        12,
+        14,
+        17
+      ],
+      "matched_sections": [
+        12
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_12",
+        "date_time": "1:50 pm on 17 August, 2023",
+        "score": 0.46635016798973083
+      },
+      {
+        "session_id": "session_17",
+        "date_time": "10:31 am on 13 October, 2023",
+        "score": 0.5241681933403015
+      },
+      {
+        "session_id": "session_5",
+        "date_time": "1:36 pm on 3 July, 2023",
+        "score": 0.5502920150756836
+      },
+      {
+        "session_id": "session_14",
+        "date_time": "1:33 pm on 25 August, 2023",
+        "score": 0.5018221735954285
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What pet does Caroline have?",
+    "answer": "guinea pig",
+    "evidence": [
+      "D13:3"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        13
+      ],
+      "retrieved_sections": [
+        13
+      ],
+      "matched_sections": [
+        13
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_13",
+        "date_time": "3:31 pm on 23 August, 2023",
+        "score": 0.5995368957519531
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What pets does Melanie have?",
+    "answer": "Two cats and a dog",
+    "evidence": [
+      "D13:4"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        13
+      ],
+      "retrieved_sections": [
+        13
+      ],
+      "matched_sections": [
+        13
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_13",
+        "date_time": "3:31 pm on 23 August, 2023",
+        "score": 0.609994649887085
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "Where did Oliver hide his bone once?",
+    "answer": "In Melanie's slipper",
+    "evidence": [
+      "D13:6"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        13
+      ],
+      "retrieved_sections": [
+        4,
+        5,
+        8,
+        12,
+        13
+      ],
+      "matched_sections": [
+        13
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_5",
+        "date_time": "1:36 pm on 3 July, 2023",
+        "score": 0.2890256643295288
+      },
+      {
+        "session_id": "session_8",
+        "date_time": "1:51 pm on 15 July, 2023",
+        "score": 0.27696385979652405
+      },
+      {
+        "session_id": "session_13",
+        "date_time": "3:31 pm on 23 August, 2023",
+        "score": 0.32575809955596924
+      },
+      {
+        "session_id": "session_12",
+        "date_time": "1:50 pm on 17 August, 2023",
+        "score": 0.29308581352233887
+      },
+      {
+        "session_id": "session_4",
+        "date_time": "10:37 am on 27 June, 2023",
+        "score": 0.2881859242916107
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What activity did Caroline used to do with her dad?",
+    "answer": "Horseback riding",
+    "evidence": [
+      "D13:7"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        13
+      ],
+      "retrieved_sections": [
+        8
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_8",
+        "date_time": "1:51 pm on 15 July, 2023",
+        "score": 0.5546969771385193
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What did Caroline make for a local church?",
+    "answer": "a stained glass window",
+    "evidence": [
+      "D14:17"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        14
+      ],
+      "retrieved_sections": [
+        5,
+        7,
+        9,
+        12,
+        14
+      ],
+      "matched_sections": [
+        14
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_5",
+        "date_time": "1:36 pm on 3 July, 2023",
+        "score": 0.5528779029846191
+      },
+      {
+        "session_id": "session_9",
+        "date_time": "2:31 pm on 17 July, 2023",
+        "score": 0.5224688053131104
+      },
+      {
+        "session_id": "session_12",
+        "date_time": "1:50 pm on 17 August, 2023",
+        "score": 0.5521393418312073
+      },
+      {
+        "session_id": "session_7",
+        "date_time": "4:33 pm on 12 July, 2023",
+        "score": 0.516936182975769
+      },
+      {
+        "session_id": "session_14",
+        "date_time": "1:33 pm on 25 August, 2023",
+        "score": 0.5324897766113281
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What did Caroline find in her neighborhood during her walk?",
+    "answer": "a rainbow sidewalk",
+    "evidence": [
+      "D14:23"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        14
+      ],
+      "retrieved_sections": [
+        12
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_12",
+        "date_time": "1:50 pm on 17 August, 2023",
+        "score": 0.5633223056793213
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "Which song motivates Caroline to be courageous?",
+    "answer": "Brave by Sara Bareilles",
+    "evidence": [
+      "D15:23"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        15
+      ],
+      "retrieved_sections": [
+        3,
+        5
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_5",
+        "date_time": "1:36 pm on 3 July, 2023",
+        "score": 0.45566898584365845
+      },
+      {
+        "session_id": "session_3",
+        "date_time": "7:55 pm on 9 June, 2023",
+        "score": 0.46227535605430603
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "Which  classical musicians does Melanie enjoy listening to?",
+    "answer": "Bach and Mozart",
+    "evidence": [
+      "D15:28"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        15
+      ],
+      "retrieved_sections": [
+        5,
+        15
+      ],
+      "matched_sections": [
+        15
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_15",
+        "date_time": "3:19 pm on 28 August, 2023",
+        "score": 0.540809690952301
+      },
+      {
+        "session_id": "session_5",
+        "date_time": "1:36 pm on 3 July, 2023",
+        "score": 0.5263279676437378
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "Who is Melanie a fan of in terms of modern music?",
+    "answer": "Ed Sheeran",
+    "evidence": [
+      "D15:28"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        15
+      ],
+      "retrieved_sections": [
+        15
+      ],
+      "matched_sections": [
+        15
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_15",
+        "date_time": "3:19 pm on 28 August, 2023",
+        "score": 0.588890552520752
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "How long has Melanie been creating art?",
+    "answer": "7 years",
+    "evidence": [
+      "D16:7"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        16
+      ],
+      "retrieved_sections": [
+        14,
+        16
+      ],
+      "matched_sections": [
+        16
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_16",
+        "date_time": "12:09 am on 13 September, 2023",
+        "score": 0.5374548435211182
+      },
+      {
+        "session_id": "session_14",
+        "date_time": "1:33 pm on 25 August, 2023",
+        "score": 0.5917576551437378
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What precautionary sign did Melanie see at the café?",
+    "answer": "A sign stating that someone is not being able to leave",
+    "evidence": [
+      "D16:16"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        16
+      ],
+      "retrieved_sections": [
+        5,
+        12
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_5",
+        "date_time": "1:36 pm on 3 July, 2023",
+        "score": 0.45262759923934937
+      },
+      {
+        "session_id": "session_12",
+        "date_time": "1:50 pm on 17 August, 2023",
+        "score": 0.4586101472377777
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What advice does Caroline give for getting started with adoption?",
+    "answer": "Do research, find an adoption agency or lawyer, gather necessary documents, and prepare emotionally.",
+    "evidence": [
+      "D17:7"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        17
+      ],
+      "retrieved_sections": [
+        2,
+        13,
+        19
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_19",
+        "date_time": "9:55 am on 22 October, 2023",
+        "score": 0.690267026424408
+      },
+      {
+        "session_id": "session_13",
+        "date_time": "3:31 pm on 23 August, 2023",
+        "score": 0.6633085012435913
+      },
+      {
+        "session_id": "session_2",
+        "date_time": "1:14 pm on 25 May, 2023",
+        "score": 0.6578348875045776
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What setback did Melanie face in October 2023?",
+    "answer": "She got hurt and had to take a break from pottery.",
+    "evidence": [
+      "D17:8"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        17
+      ],
+      "retrieved_sections": [
+        4,
+        5,
+        6,
+        7,
+        14
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_14",
+        "date_time": "1:33 pm on 25 August, 2023",
+        "score": 0.5262451171875
+      },
+      {
+        "session_id": "session_7",
+        "date_time": "4:33 pm on 12 July, 2023",
+        "score": 0.5427001714706421
+      },
+      {
+        "session_id": "session_6",
+        "date_time": "8:18 pm on 6 July, 2023",
+        "score": 0.5423543453216553
+      },
+      {
+        "session_id": "session_5",
+        "date_time": "1:36 pm on 3 July, 2023",
+        "score": 0.5470377206802368
+      },
+      {
+        "session_id": "session_4",
+        "date_time": "10:37 am on 27 June, 2023",
+        "score": 0.5284100770950317
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What does Melanie do to keep herself busy during her pottery break?",
+    "answer": "Read a book and paint.",
+    "evidence": [
+      "D17:10"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        17
+      ],
+      "retrieved_sections": [
+        5,
+        17
+      ],
+      "matched_sections": [
+        17
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_5",
+        "date_time": "1:36 pm on 3 July, 2023",
+        "score": 0.607035756111145
+      },
+      {
+        "session_id": "session_17",
+        "date_time": "10:31 am on 13 October, 2023",
+        "score": 0.5102826356887817
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What painting did Melanie show to Caroline on October 13, 2023?",
+    "answer": "A painting inspired by sunsets with a pink sky.",
+    "evidence": [
+      "D17:12"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        17
+      ],
+      "retrieved_sections": [
+        13,
+        14,
+        17
+      ],
+      "matched_sections": [
+        17
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_17",
+        "date_time": "10:31 am on 13 October, 2023",
+        "score": 0.6138461232185364
+      },
+      {
+        "session_id": "session_13",
+        "date_time": "3:31 pm on 23 August, 2023",
+        "score": 0.5951090455055237
+      },
+      {
+        "session_id": "session_14",
+        "date_time": "1:33 pm on 25 August, 2023",
+        "score": 0.6322021484375
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What kind of painting did Caroline share with Melanie on October 13, 2023?",
+    "answer": "An abstract painting with blue streaks on a wall.",
+    "evidence": [
+      "D17:14"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        17
+      ],
+      "retrieved_sections": [
+        1,
+        13,
+        17
+      ],
+      "matched_sections": [
+        17
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_17",
+        "date_time": "10:31 am on 13 October, 2023",
+        "score": 0.6305941343307495
+      },
+      {
+        "session_id": "session_13",
+        "date_time": "3:31 pm on 23 August, 2023",
+        "score": 0.6167341470718384
+      },
+      {
+        "session_id": "session_1",
+        "date_time": "1:56 pm on 8 May, 2023",
+        "score": 0.6070226430892944
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What was the poetry reading that Caroline attended about?",
+    "answer": "It was a transgender poetry reading where transgender people shared their stories.",
+    "evidence": [
+      "D17:18"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        17
+      ],
+      "retrieved_sections": [
+        17
+      ],
+      "matched_sections": [
+        17
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_17",
+        "date_time": "10:31 am on 13 October, 2023",
+        "score": 0.5457489490509033
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What did the posters at the poetry reading say?",
+    "answer": "\"Trans Lives Matter\"",
+    "evidence": [
+      "D17:19"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        17
+      ],
+      "retrieved_sections": [
+        17
+      ],
+      "matched_sections": [
+        17
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_17",
+        "date_time": "10:31 am on 13 October, 2023",
+        "score": 0.444200724363327
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What does Caroline's drawing symbolize for her?",
+    "answer": "Freedom and being true to herself.",
+    "evidence": [
+      "D17:23"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        17
+      ],
+      "retrieved_sections": [
+        1,
+        12,
+        13,
+        14,
+        17
+      ],
+      "matched_sections": [
+        17
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_13",
+        "date_time": "3:31 pm on 23 August, 2023",
+        "score": 0.5370339751243591
+      },
+      {
+        "session_id": "session_17",
+        "date_time": "10:31 am on 13 October, 2023",
+        "score": 0.5407755970954895
+      },
+      {
+        "session_id": "session_1",
+        "date_time": "1:56 pm on 8 May, 2023",
+        "score": 0.5112823247909546
+      },
+      {
+        "session_id": "session_12",
+        "date_time": "1:50 pm on 17 August, 2023",
+        "score": 0.5315295457839966
+      },
+      {
+        "session_id": "session_14",
+        "date_time": "1:33 pm on 25 August, 2023",
+        "score": 0.5381960272789001
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "How do Melanie and Caroline describe their journey through life together?",
+    "answer": "An ongoing adventure of learning and growing.",
+    "evidence": [
+      "D17:25"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        17
+      ],
+      "retrieved_sections": [
+        4,
+        6,
+        7,
+        16,
+        18
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_4",
+        "date_time": "10:37 am on 27 June, 2023",
+        "score": 0.6761590242385864
+      },
+      {
+        "session_id": "session_6",
+        "date_time": "8:18 pm on 6 July, 2023",
+        "score": 0.7308995723724365
+      },
+      {
+        "session_id": "session_7",
+        "date_time": "4:33 pm on 12 July, 2023",
+        "score": 0.6790839433670044
+      },
+      {
+        "session_id": "session_16",
+        "date_time": "12:09 am on 13 September, 2023",
+        "score": 0.7001455426216125
+      },
+      {
+        "session_id": "session_18",
+        "date_time": "6:55 pm on 20 October, 2023",
+        "score": 0.6954483985900879
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What happened to Melanie's son on their road trip?",
+    "answer": "He got into an accident",
+    "evidence": [
+      "D18:1"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        18
+      ],
+      "retrieved_sections": [
+        18
+      ],
+      "matched_sections": [
+        18
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_18",
+        "date_time": "6:55 pm on 20 October, 2023",
+        "score": 0.6642184257507324
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "How did Melanie's son handle the accident?",
+    "answer": "He was scared but reassured by his family",
+    "evidence": [
+      "D18:6",
+      "D18:7"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        18
+      ],
+      "retrieved_sections": [
+        18
+      ],
+      "matched_sections": [
+        18
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_18",
+        "date_time": "6:55 pm on 20 October, 2023",
+        "score": 0.6212178468704224
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "How did Melanie feel about her family after the accident?",
+    "answer": "They are important and mean the world to her",
+    "evidence": [
+      "D18:5"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        18
+      ],
+      "retrieved_sections": [
+        18
+      ],
+      "matched_sections": [
+        18
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_18",
+        "date_time": "6:55 pm on 20 October, 2023",
+        "score": 0.644885241985321
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "How did Melanie's children handle the accident?",
+    "answer": "They were scared but resilient",
+    "evidence": [
+      "D18:7"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        18
+      ],
+      "retrieved_sections": [
+        18
+      ],
+      "matched_sections": [
+        18
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_18",
+        "date_time": "6:55 pm on 20 October, 2023",
+        "score": 0.6265271306037903
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "How did Melanie feel after the accident?",
+    "answer": "Grateful and thankful for her family",
+    "evidence": [
+      "D18:5"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        18
+      ],
+      "retrieved_sections": [
+        18
+      ],
+      "matched_sections": [
+        18
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_18",
+        "date_time": "6:55 pm on 20 October, 2023",
+        "score": 0.5604281425476074
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What was Melanie's reaction to her children enjoying the Grand Canyon?",
+    "answer": "She was happy and thankful",
+    "evidence": [
+      "D18:5"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        18
+      ],
+      "retrieved_sections": [
+        6,
+        10,
+        18
+      ],
+      "matched_sections": [
+        18
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_18",
+        "date_time": "6:55 pm on 20 October, 2023",
+        "score": 0.5605283379554749
+      },
+      {
+        "session_id": "session_6",
+        "date_time": "8:18 pm on 6 July, 2023",
+        "score": 0.5444301962852478
+      },
+      {
+        "session_id": "session_10",
+        "date_time": "8:56 pm on 20 July, 2023",
+        "score": 0.5305497646331787
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What do Melanie's family give her?",
+    "answer": "Strength and motivation",
+    "evidence": [
+      "D18:9"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        18
+      ],
+      "retrieved_sections": [
+        4
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_4",
+        "date_time": "10:37 am on 27 June, 2023",
+        "score": 0.6266185641288757
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "How did Melanie feel about her family supporting her?",
+    "answer": "She appreciated them a lot",
+    "evidence": [
+      "D18:13"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        18
+      ],
+      "retrieved_sections": [
+        6,
+        8,
+        10
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_6",
+        "date_time": "8:18 pm on 6 July, 2023",
+        "score": 0.6254605054855347
+      },
+      {
+        "session_id": "session_8",
+        "date_time": "1:51 pm on 15 July, 2023",
+        "score": 0.611591100692749
+      },
+      {
+        "session_id": "session_10",
+        "date_time": "8:56 pm on 20 July, 2023",
+        "score": 0.5899577140808105
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What did Melanie do after the road trip to relax?",
+    "answer": "Went on a nature walk or hike",
+    "evidence": [
+      "D18:17"
+    ],
+    "category": 4,
+    "eval": {
+      "gold_sections": [
+        18
+      ],
+      "retrieved_sections": [
+        18
+      ],
+      "matched_sections": [
+        18
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_18",
+        "date_time": "6:55 pm on 20 October, 2023",
+        "score": 0.649797797203064
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What did Caroline realize after her charity race?",
+    "answer": "",
+    "evidence": [
+      "D2:3"
+    ],
+    "category": 5,
+    "eval": {
+      "gold_sections": [
+        2
+      ],
+      "retrieved_sections": [
+        2
+      ],
+      "matched_sections": [
+        2
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_2",
+        "date_time": "1:14 pm on 25 May, 2023",
+        "score": 0.5178334712982178
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What are Melanie's plans for the summer with respect to adoption?",
+    "answer": "",
+    "evidence": [
+      "D2:8"
+    ],
+    "category": 5,
+    "eval": {
+      "gold_sections": [
+        2
+      ],
+      "retrieved_sections": [
+        2
+      ],
+      "matched_sections": [
+        2
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_2",
+        "date_time": "1:14 pm on 25 May, 2023",
+        "score": 0.6491423845291138
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What type of individuals does the adoption agency Melanie is considering support?",
+    "answer": "",
+    "evidence": [
+      "D2:12"
+    ],
+    "category": 5,
+    "eval": {
+      "gold_sections": [
+        2
+      ],
+      "retrieved_sections": [
+        19
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_19",
+        "date_time": "9:55 am on 22 October, 2023",
+        "score": 0.6436456441879272
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "Why did Melanie choose the adoption agency?",
+    "answer": "",
+    "evidence": [
+      "D2:12"
+    ],
+    "category": 5,
+    "eval": {
+      "gold_sections": [
+        2
+      ],
+      "retrieved_sections": [
+        2,
+        17,
+        19
+      ],
+      "matched_sections": [
+        2
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_17",
+        "date_time": "10:31 am on 13 October, 2023",
+        "score": 0.6316401362419128
+      },
+      {
+        "session_id": "session_19",
+        "date_time": "9:55 am on 22 October, 2023",
+        "score": 0.6381101608276367
+      },
+      {
+        "session_id": "session_2",
+        "date_time": "1:14 pm on 25 May, 2023",
+        "score": 0.6545122861862183
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What is Melanie excited about in her adoption process?",
+    "answer": "",
+    "evidence": [
+      "D2:14"
+    ],
+    "category": 5,
+    "eval": {
+      "gold_sections": [
+        2
+      ],
+      "retrieved_sections": [
+        19
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_19",
+        "date_time": "9:55 am on 22 October, 2023",
+        "score": 0.6801694631576538
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What does Melanie's necklace symbolize?",
+    "answer": "",
+    "evidence": [
+      "D4:3"
+    ],
+    "category": 5,
+    "eval": {
+      "gold_sections": [
+        4
+      ],
+      "retrieved_sections": [
+        4
+      ],
+      "matched_sections": [
+        4
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_4",
+        "date_time": "10:37 am on 27 June, 2023",
+        "score": 0.5649393200874329
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What country is Melanie's grandma from?",
+    "answer": "",
+    "evidence": [
+      "D4:3"
+    ],
+    "category": 5,
+    "eval": {
+      "gold_sections": [
+        4
+      ],
+      "retrieved_sections": [
+        4
+      ],
+      "matched_sections": [
+        4
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_4",
+        "date_time": "10:37 am on 27 June, 2023",
+        "score": 0.5783419013023376
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What was grandma's gift to Melanie?",
+    "answer": "",
+    "evidence": [
+      "D4:3"
+    ],
+    "category": 5,
+    "eval": {
+      "gold_sections": [
+        4
+      ],
+      "retrieved_sections": [
+        4
+      ],
+      "matched_sections": [
+        4
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_4",
+        "date_time": "10:37 am on 27 June, 2023",
+        "score": 0.573116660118103
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What was grandpa's gift to Caroline?",
+    "answer": "",
+    "evidence": [
+      "D4:3"
+    ],
+    "category": 5,
+    "eval": {
+      "gold_sections": [
+        4
+      ],
+      "retrieved_sections": [
+        4
+      ],
+      "matched_sections": [
+        4
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_4",
+        "date_time": "10:37 am on 27 June, 2023",
+        "score": 0.5160918235778809
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What is Caroline's hand-painted bowl a reminder of?",
+    "answer": "",
+    "evidence": [
+      "D4:5"
+    ],
+    "category": 5,
+    "eval": {
+      "gold_sections": [
+        4
+      ],
+      "retrieved_sections": [
+        1,
+        13,
+        17
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_1",
+        "date_time": "1:56 pm on 8 May, 2023",
+        "score": 0.44860780239105225
+      },
+      {
+        "session_id": "session_17",
+        "date_time": "10:31 am on 13 October, 2023",
+        "score": 0.5214061141014099
+      },
+      {
+        "session_id": "session_13",
+        "date_time": "3:31 pm on 23 August, 2023",
+        "score": 0.486458420753479
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What did Caroline and her family do while camping?",
+    "answer": "",
+    "evidence": [
+      "D4:8"
+    ],
+    "category": 5,
+    "eval": {
+      "gold_sections": [
+        4
+      ],
+      "retrieved_sections": [
+        4,
+        10,
+        18
+      ],
+      "matched_sections": [
+        4
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_18",
+        "date_time": "6:55 pm on 20 October, 2023",
+        "score": 0.6223331689834595
+      },
+      {
+        "session_id": "session_10",
+        "date_time": "8:56 pm on 20 July, 2023",
+        "score": 0.5802919864654541
+      },
+      {
+        "session_id": "session_4",
+        "date_time": "10:37 am on 27 June, 2023",
+        "score": 0.5320115089416504
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What kind of counseling and mental health services is Melanie interested in pursuing?",
+    "answer": "",
+    "evidence": [
+      "D4:13"
+    ],
+    "category": 5,
+    "eval": {
+      "gold_sections": [
+        4
+      ],
+      "retrieved_sections": [
+        1,
+        5,
+        7
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_7",
+        "date_time": "4:33 pm on 12 July, 2023",
+        "score": 0.6530193090438843
+      },
+      {
+        "session_id": "session_1",
+        "date_time": "1:56 pm on 8 May, 2023",
+        "score": 0.6359035968780518
+      },
+      {
+        "session_id": "session_5",
+        "date_time": "1:36 pm on 3 July, 2023",
+        "score": 0.6115444898605347
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What kind of counseling workshop did Melanie attend recently?",
+    "answer": "",
+    "evidence": [
+      "D4:13"
+    ],
+    "category": 5,
+    "eval": {
+      "gold_sections": [
+        4
+      ],
+      "retrieved_sections": [
+        5
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_5",
+        "date_time": "1:36 pm on 3 July, 2023",
+        "score": 0.6135245561599731
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What motivated Melanie to pursue counseling?",
+    "answer": "",
+    "evidence": [
+      "D4:15"
+    ],
+    "category": 5,
+    "eval": {
+      "gold_sections": [
+        4
+      ],
+      "retrieved_sections": [
+        5
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_5",
+        "date_time": "1:36 pm on 3 July, 2023",
+        "score": 0.5834556818008423
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What kind of place does Melanie want to create for people?",
+    "answer": "",
+    "evidence": [
+      "D4:15"
+    ],
+    "category": 5,
+    "eval": {
+      "gold_sections": [
+        4
+      ],
+      "retrieved_sections": [
+        4,
+        5,
+        7,
+        12,
+        16
+      ],
+      "matched_sections": [
+        4
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_7",
+        "date_time": "4:33 pm on 12 July, 2023",
+        "score": 0.5783100128173828
+      },
+      {
+        "session_id": "session_16",
+        "date_time": "12:09 am on 13 September, 2023",
+        "score": 0.6100037097930908
+      },
+      {
+        "session_id": "session_5",
+        "date_time": "1:36 pm on 3 July, 2023",
+        "score": 0.6057411432266235
+      },
+      {
+        "session_id": "session_12",
+        "date_time": "1:50 pm on 17 August, 2023",
+        "score": 0.5865611433982849
+      },
+      {
+        "session_id": "session_4",
+        "date_time": "10:37 am on 27 June, 2023",
+        "score": 0.572162389755249
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "Did Caroline make the black and white bowl in the photo?",
+    "answer": "No",
+    "evidence": [
+      "D5:8"
+    ],
+    "category": 5,
+    "eval": {
+      "gold_sections": [
+        5
+      ],
+      "retrieved_sections": [
+        5,
+        10,
+        13,
+        14,
+        17
+      ],
+      "matched_sections": [
+        5
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_14",
+        "date_time": "1:33 pm on 25 August, 2023",
+        "score": 0.401334673166275
+      },
+      {
+        "session_id": "session_10",
+        "date_time": "8:56 pm on 20 July, 2023",
+        "score": 0.3787330985069275
+      },
+      {
+        "session_id": "session_13",
+        "date_time": "3:31 pm on 23 August, 2023",
+        "score": 0.400663286447525
+      },
+      {
+        "session_id": "session_17",
+        "date_time": "10:31 am on 13 October, 2023",
+        "score": 0.40050792694091797
+      },
+      {
+        "session_id": "session_5",
+        "date_time": "1:36 pm on 3 July, 2023",
+        "score": 0.3981379568576813
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What are the new shoes that Caroline got used for?",
+    "answer": "",
+    "evidence": [
+      "D7:19"
+    ],
+    "category": 5,
+    "eval": {
+      "gold_sections": [
+        7
+      ],
+      "retrieved_sections": [
+        4
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_4",
+        "date_time": "10:37 am on 27 June, 2023",
+        "score": 0.4902989864349365
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What is Caroline's reason for getting into running?",
+    "answer": "",
+    "evidence": [
+      "D7:21"
+    ],
+    "category": 5,
+    "eval": {
+      "gold_sections": [
+        7
+      ],
+      "retrieved_sections": [
+        5,
+        6,
+        12,
+        15,
+        19
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_5",
+        "date_time": "1:36 pm on 3 July, 2023",
+        "score": 0.5091594457626343
+      },
+      {
+        "session_id": "session_6",
+        "date_time": "8:18 pm on 6 July, 2023",
+        "score": 0.5054903030395508
+      },
+      {
+        "session_id": "session_12",
+        "date_time": "1:50 pm on 17 August, 2023",
+        "score": 0.5098509788513184
+      },
+      {
+        "session_id": "session_15",
+        "date_time": "3:19 pm on 28 August, 2023",
+        "score": 0.5027467012405396
+      },
+      {
+        "session_id": "session_19",
+        "date_time": "9:55 am on 22 October, 2023",
+        "score": 0.49829989671707153
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What does Caroline say running has been great for?",
+    "answer": "",
+    "evidence": [
+      "D7:24"
+    ],
+    "category": 5,
+    "eval": {
+      "gold_sections": [
+        7
+      ],
+      "retrieved_sections": [
+        5,
+        6,
+        7,
+        12,
+        16
+      ],
+      "matched_sections": [
+        7
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_12",
+        "date_time": "1:50 pm on 17 August, 2023",
+        "score": 0.5112518072128296
+      },
+      {
+        "session_id": "session_7",
+        "date_time": "4:33 pm on 12 July, 2023",
+        "score": 0.5215963125228882
+      },
+      {
+        "session_id": "session_16",
+        "date_time": "12:09 am on 13 September, 2023",
+        "score": 0.5473253130912781
+      },
+      {
+        "session_id": "session_6",
+        "date_time": "8:18 pm on 6 July, 2023",
+        "score": 0.4835487902164459
+      },
+      {
+        "session_id": "session_5",
+        "date_time": "1:36 pm on 3 July, 2023",
+        "score": 0.4810067117214203
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What did Melanie see at the council meeting for adoption?",
+    "answer": "",
+    "evidence": [
+      "D8:9"
+    ],
+    "category": 5,
+    "eval": {
+      "gold_sections": [
+        8
+      ],
+      "retrieved_sections": [
+        8
+      ],
+      "matched_sections": [
+        8
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_8",
+        "date_time": "1:51 pm on 15 July, 2023",
+        "score": 0.5729511380195618
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What inspired Melanie's painting for the art show?",
+    "answer": "",
+    "evidence": [
+      "D9:16"
+    ],
+    "category": 5,
+    "eval": {
+      "gold_sections": [
+        9
+      ],
+      "retrieved_sections": [
+        1,
+        9,
+        14,
+        17
+      ],
+      "matched_sections": [
+        9
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_14",
+        "date_time": "1:33 pm on 25 August, 2023",
+        "score": 0.6103382110595703
+      },
+      {
+        "session_id": "session_17",
+        "date_time": "10:31 am on 13 October, 2023",
+        "score": 0.6146640777587891
+      },
+      {
+        "session_id": "session_9",
+        "date_time": "2:31 pm on 17 July, 2023",
+        "score": 0.6114641427993774
+      },
+      {
+        "session_id": "session_1",
+        "date_time": "1:56 pm on 8 May, 2023",
+        "score": 0.5806322693824768
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What inspired Caroline's sculpture for the art show?",
+    "answer": "",
+    "evidence": [
+      "D9:16"
+    ],
+    "category": 5,
+    "eval": {
+      "gold_sections": [
+        9
+      ],
+      "retrieved_sections": [
+        9,
+        14
+      ],
+      "matched_sections": [
+        9
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_14",
+        "date_time": "1:33 pm on 25 August, 2023",
+        "score": 0.5699704885482788
+      },
+      {
+        "session_id": "session_9",
+        "date_time": "2:31 pm on 17 July, 2023",
+        "score": 0.5583863258361816
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "How often does Caroline go to the beach with her kids?",
+    "answer": "",
+    "evidence": [
+      "D10:10"
+    ],
+    "category": 5,
+    "eval": {
+      "gold_sections": [
+        10
+      ],
+      "retrieved_sections": [
+        6,
+        10
+      ],
+      "matched_sections": [
+        10
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_6",
+        "date_time": "8:18 pm on 6 July, 2023",
+        "score": 0.4694365859031677
+      },
+      {
+        "session_id": "session_10",
+        "date_time": "8:56 pm on 20 July, 2023",
+        "score": 0.4851158559322357
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What did Caroline and her family see during their camping trip last year?",
+    "answer": "",
+    "evidence": [
+      "D10:14"
+    ],
+    "category": 5,
+    "eval": {
+      "gold_sections": [
+        10
+      ],
+      "retrieved_sections": [
+        10,
+        18
+      ],
+      "matched_sections": [
+        10
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_18",
+        "date_time": "6:55 pm on 20 October, 2023",
+        "score": 0.6156590580940247
+      },
+      {
+        "session_id": "session_10",
+        "date_time": "8:56 pm on 20 July, 2023",
+        "score": 0.5799579620361328
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "How did Caroline feel while watching the meteor shower?",
+    "answer": "",
+    "evidence": [
+      "D10:18"
+    ],
+    "category": 5,
+    "eval": {
+      "gold_sections": [
+        10
+      ],
+      "retrieved_sections": [
+        10
+      ],
+      "matched_sections": [
+        10
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_10",
+        "date_time": "8:56 pm on 20 July, 2023",
+        "score": 0.5414586067199707
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "Why did Caroline choose to use colors and patterns in her pottery project?",
+    "answer": "",
+    "evidence": [
+      "D12:6"
+    ],
+    "category": 5,
+    "eval": {
+      "gold_sections": [
+        12
+      ],
+      "retrieved_sections": [
+        5,
+        12,
+        14,
+        17
+      ],
+      "matched_sections": [
+        12
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_17",
+        "date_time": "10:31 am on 13 October, 2023",
+        "score": 0.5080723762512207
+      },
+      {
+        "session_id": "session_12",
+        "date_time": "1:50 pm on 17 August, 2023",
+        "score": 0.4468650817871094
+      },
+      {
+        "session_id": "session_5",
+        "date_time": "1:36 pm on 3 July, 2023",
+        "score": 0.5163024663925171
+      },
+      {
+        "session_id": "session_14",
+        "date_time": "1:33 pm on 25 August, 2023",
+        "score": 0.48741042613983154
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "Is Oscar Melanie's pet?",
+    "answer": "No",
+    "evidence": [
+      "D13:3"
+    ],
+    "category": 5,
+    "eval": {
+      "gold_sections": [
+        13
+      ],
+      "retrieved_sections": [
+        13
+      ],
+      "matched_sections": [
+        13
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_13",
+        "date_time": "3:31 pm on 23 August, 2023",
+        "score": 0.5691343545913696
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "Where did Oscar hide his bone once?",
+    "answer": "",
+    "evidence": [
+      "D13:6"
+    ],
+    "category": 5,
+    "eval": {
+      "gold_sections": [
+        13
+      ],
+      "retrieved_sections": [
+        1,
+        3,
+        4,
+        5,
+        13
+      ],
+      "matched_sections": [
+        13
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_13",
+        "date_time": "3:31 pm on 23 August, 2023",
+        "score": 0.33714014291763306
+      },
+      {
+        "session_id": "session_5",
+        "date_time": "1:36 pm on 3 July, 2023",
+        "score": 0.24225588142871857
+      },
+      {
+        "session_id": "session_1",
+        "date_time": "1:56 pm on 8 May, 2023",
+        "score": 0.24031083285808563
+      },
+      {
+        "session_id": "session_4",
+        "date_time": "10:37 am on 27 June, 2023",
+        "score": 0.2598194479942322
+      },
+      {
+        "session_id": "session_3",
+        "date_time": "7:55 pm on 9 June, 2023",
+        "score": 0.24445728957653046
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What activity did Melanie used to do with her dad?",
+    "answer": "",
+    "evidence": [
+      "D13:7"
+    ],
+    "category": 5,
+    "eval": {
+      "gold_sections": [
+        13
+      ],
+      "retrieved_sections": [
+        8
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_8",
+        "date_time": "1:51 pm on 15 July, 2023",
+        "score": 0.5713472366333008
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What did Melanie make for a local church?",
+    "answer": "",
+    "evidence": [
+      "D14:17"
+    ],
+    "category": 5,
+    "eval": {
+      "gold_sections": [
+        14
+      ],
+      "retrieved_sections": [
+        5,
+        7,
+        12
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_5",
+        "date_time": "1:36 pm on 3 July, 2023",
+        "score": 0.6069073677062988
+      },
+      {
+        "session_id": "session_7",
+        "date_time": "4:33 pm on 12 July, 2023",
+        "score": 0.5430673360824585
+      },
+      {
+        "session_id": "session_12",
+        "date_time": "1:50 pm on 17 August, 2023",
+        "score": 0.5733288526535034
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What did Melanie find in her neighborhood during her walk?",
+    "answer": "",
+    "evidence": [
+      "D14:23"
+    ],
+    "category": 5,
+    "eval": {
+      "gold_sections": [
+        14
+      ],
+      "retrieved_sections": [
+        12
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_12",
+        "date_time": "1:50 pm on 17 August, 2023",
+        "score": 0.569715678691864
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "Which song motivates Melanie to be courageous?",
+    "answer": "",
+    "evidence": [
+      "D15:23"
+    ],
+    "category": 5,
+    "eval": {
+      "gold_sections": [
+        15
+      ],
+      "retrieved_sections": [
+        5
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_5",
+        "date_time": "1:36 pm on 3 July, 2023",
+        "score": 0.5018577575683594
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What type of instrument does Caroline play?",
+    "answer": "",
+    "evidence": [
+      "D15:26"
+    ],
+    "category": 5,
+    "eval": {
+      "gold_sections": [
+        15
+      ],
+      "retrieved_sections": [
+        5,
+        15
+      ],
+      "matched_sections": [
+        15
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_5",
+        "date_time": "1:36 pm on 3 July, 2023",
+        "score": 0.4783336818218231
+      },
+      {
+        "session_id": "session_15",
+        "date_time": "3:19 pm on 28 August, 2023",
+        "score": 0.46948519349098206
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "Which classical musicians does Caroline enjoy listening to?",
+    "answer": "",
+    "evidence": [
+      "D15:28"
+    ],
+    "category": 5,
+    "eval": {
+      "gold_sections": [
+        15
+      ],
+      "retrieved_sections": [
+        15
+      ],
+      "matched_sections": [
+        15
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_15",
+        "date_time": "3:19 pm on 28 August, 2023",
+        "score": 0.5164093971252441
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "Who is Caroline a fan of in terms of modern music?",
+    "answer": "",
+    "evidence": [
+      "D15:28"
+    ],
+    "category": 5,
+    "eval": {
+      "gold_sections": [
+        15
+      ],
+      "retrieved_sections": [
+        15
+      ],
+      "matched_sections": [
+        15
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_15",
+        "date_time": "3:19 pm on 28 August, 2023",
+        "score": 0.5392434597015381
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What precautionary sign did Caroline see at the café?",
+    "answer": "",
+    "evidence": [
+      "D16:16"
+    ],
+    "category": 5,
+    "eval": {
+      "gold_sections": [
+        16
+      ],
+      "retrieved_sections": [
+        4,
+        5,
+        12,
+        14
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_5",
+        "date_time": "1:36 pm on 3 July, 2023",
+        "score": 0.413488507270813
+      },
+      {
+        "session_id": "session_12",
+        "date_time": "1:50 pm on 17 August, 2023",
+        "score": 0.4498675763607025
+      },
+      {
+        "session_id": "session_4",
+        "date_time": "10:37 am on 27 June, 2023",
+        "score": 0.41582781076431274
+      },
+      {
+        "session_id": "session_14",
+        "date_time": "1:33 pm on 25 August, 2023",
+        "score": 0.438353568315506
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What setback did Caroline face recently?",
+    "answer": "",
+    "evidence": [
+      "D17:8"
+    ],
+    "category": 5,
+    "eval": {
+      "gold_sections": [
+        17
+      ],
+      "retrieved_sections": [
+        5,
+        18
+      ],
+      "matched_sections": [],
+      "hit_at_k": false,
+      "section_recall_at_k": 0.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_18",
+        "date_time": "6:55 pm on 20 October, 2023",
+        "score": 0.5185513496398926
+      },
+      {
+        "session_id": "session_5",
+        "date_time": "1:36 pm on 3 July, 2023",
+        "score": 0.5187054872512817
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What does Caroline do to keep herself busy during her pottery break?",
+    "answer": "",
+    "evidence": [
+      "D17:10"
+    ],
+    "category": 5,
+    "eval": {
+      "gold_sections": [
+        17
+      ],
+      "retrieved_sections": [
+        5,
+        17
+      ],
+      "matched_sections": [
+        17
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_5",
+        "date_time": "1:36 pm on 3 July, 2023",
+        "score": 0.5813273191452026
+      },
+      {
+        "session_id": "session_17",
+        "date_time": "10:31 am on 13 October, 2023",
+        "score": 0.5060426592826843
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What was the poetry reading that Melanie attended about?",
+    "answer": "",
+    "evidence": [
+      "D17:18"
+    ],
+    "category": 5,
+    "eval": {
+      "gold_sections": [
+        17
+      ],
+      "retrieved_sections": [
+        17
+      ],
+      "matched_sections": [
+        17
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_17",
+        "date_time": "10:31 am on 13 October, 2023",
+        "score": 0.5969984531402588
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What happened to Caroline's son on their road trip?",
+    "answer": "",
+    "evidence": [
+      "D18:1"
+    ],
+    "category": 5,
+    "eval": {
+      "gold_sections": [
+        18
+      ],
+      "retrieved_sections": [
+        18
+      ],
+      "matched_sections": [
+        18
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_18",
+        "date_time": "6:55 pm on 20 October, 2023",
+        "score": 0.6406990885734558
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "How did Caroline's son handle the accident?",
+    "answer": "",
+    "evidence": [
+      "D18:6",
+      "D18:7"
+    ],
+    "category": 5,
+    "eval": {
+      "gold_sections": [
+        18
+      ],
+      "retrieved_sections": [
+        18
+      ],
+      "matched_sections": [
+        18
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_18",
+        "date_time": "6:55 pm on 20 October, 2023",
+        "score": 0.5688055157661438
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "How did Caroline feel about her family after the accident?",
+    "answer": "",
+    "evidence": [
+      "D18:5"
+    ],
+    "category": 5,
+    "eval": {
+      "gold_sections": [
+        18
+      ],
+      "retrieved_sections": [
+        18
+      ],
+      "matched_sections": [
+        18
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_18",
+        "date_time": "6:55 pm on 20 October, 2023",
+        "score": 0.5816938281059265
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "How did Caroline's children handle the accident?",
+    "answer": "",
+    "evidence": [
+      "D18:7"
+    ],
+    "category": 5,
+    "eval": {
+      "gold_sections": [
+        18
+      ],
+      "retrieved_sections": [
+        18
+      ],
+      "matched_sections": [
+        18
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_18",
+        "date_time": "6:55 pm on 20 October, 2023",
+        "score": 0.5805160999298096
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "How did Caroline feel after the accident?",
+    "answer": "",
+    "evidence": [
+      "D18:5"
+    ],
+    "category": 5,
+    "eval": {
+      "gold_sections": [
+        18
+      ],
+      "retrieved_sections": [
+        18
+      ],
+      "matched_sections": [
+        18
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_18",
+        "date_time": "6:55 pm on 20 October, 2023",
+        "score": 0.5155587196350098
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What was Caroline's reaction to her children enjoying the Grand Canyon?",
+    "answer": "",
+    "evidence": [
+      "D18:5"
+    ],
+    "category": 5,
+    "eval": {
+      "gold_sections": [
+        18
+      ],
+      "retrieved_sections": [
+        6,
+        10,
+        13,
+        14,
+        18
+      ],
+      "matched_sections": [
+        18
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_6",
+        "date_time": "8:18 pm on 6 July, 2023",
+        "score": 0.4877259135246277
+      },
+      {
+        "session_id": "session_13",
+        "date_time": "3:31 pm on 23 August, 2023",
+        "score": 0.4679233729839325
+      },
+      {
+        "session_id": "session_18",
+        "date_time": "6:55 pm on 20 October, 2023",
+        "score": 0.49704083800315857
+      },
+      {
+        "session_id": "session_10",
+        "date_time": "8:56 pm on 20 July, 2023",
+        "score": 0.4843960702419281
+      },
+      {
+        "session_id": "session_14",
+        "date_time": "1:33 pm on 25 August, 2023",
+        "score": 0.46637046337127686
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What did Caroline do after the road trip to relax?",
+    "answer": "",
+    "evidence": [
+      "D18:17"
+    ],
+    "category": 5,
+    "eval": {
+      "gold_sections": [
+        18
+      ],
+      "retrieved_sections": [
+        18
+      ],
+      "matched_sections": [
+        18
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_18",
+        "date_time": "6:55 pm on 20 October, 2023",
+        "score": 0.6176342964172363
+      }
+    ]
+  },
+  {
+    "sample_id": "conv-26",
+    "question": "What does Caroline love most about camping with her family?",
+    "answer": "",
+    "evidence": [
+      "D18:21"
+    ],
+    "category": 5,
+    "eval": {
+      "gold_sections": [
+        18
+      ],
+      "retrieved_sections": [
+        4,
+        10,
+        18
+      ],
+      "matched_sections": [
+        18
+      ],
+      "hit_at_k": true,
+      "section_recall_at_k": 1.0
+    },
+    "retrieved": [
+      {
+        "session_id": "session_18",
+        "date_time": "6:55 pm on 20 October, 2023",
+        "score": 0.659038782119751
+      },
+      {
+        "session_id": "session_4",
+        "date_time": "10:37 am on 27 June, 2023",
+        "score": 0.5830615162849426
+      },
+      {
+        "session_id": "session_10",
+        "date_time": "8:56 pm on 20 July, 2023",
+        "score": 0.5867692828178406
+      }
+    ]
+  }
+]
